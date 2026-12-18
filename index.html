@@ -3,1248 +3,309 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>游戏策划作品集 · 叙事人设 × 新手体验 × 系统架构</title>
+  <title>陈岳钧 · 游戏策划作品集</title>
+  <meta name="description" content="陈岳钧 · 游戏剧情 / 文案策划作品集：按项目独立呈现角色人设、配音台本、需求文档与系统策划案。" />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111111'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23fafaf7' font-family='sans-serif' font-size='28' font-weight='600'%3E陈%3C/text%3E%3C/svg%3E" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <!-- ==================== STICKY TOP NAV ==================== -->
-  <header class="top-nav">
-    <div class="top-nav-inner">
-      <a href="#hero" class="brand">
-        <span class="brand-seal">策</span>
-        <div>
-          <div style="font-size:14.5px;line-height:1.15;">游戏策划作品集</div>
-          <div class="brand-sub">GAME DESIGN PORTFOLIO</div>
-        </div>
-      </a>
-
-      <nav class="nav-links" aria-label="作品集目录">
-        <a href="#overview" class="nav-link active">项目总览</a>
-        <a href="#ch-character" class="nav-link">01 角色人设</a>
-        <a href="#ch-onboarding" class="nav-link">02 新手引导</a>
-        <a href="#ch-comic" class="nav-link">03 开局演出</a>
-        <a href="#ch-packaging" class="nav-link">04 商业包装</a>
-        <a href="#ch-indie" class="nav-link">05 独立项目</a>
+  <header class="nav" id="nav">
+    <div class="wrap">
+      <a href="#top" class="brand">陈岳钧<span>游戏策划</span></a>
+      <nav class="nav-links">
+        <a href="#p-fz">01 风之痕迹</a>
+        <a href="#p-xx">02 国风 MMO（在研）</a>
+        <a href="#p-fam">03 万世仙谱</a>
+        <a href="#p-mcn">04 星海 MCN</a>
+        <a href="#about">关于</a>
       </nav>
-
-      <div class="nav-actions">
-        <button class="btn-print" onclick="window.print()" title="调用浏览器打印并另存为横向 A4 PDF">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
-          <span>导出 / 打印 PDF</span>
-        </button>
-      </div>
     </div>
   </header>
 
-  <!-- ==================== HERO SECTION ==================== -->
-  <section id="hero" class="hero">
-    <div class="hero-bg-map" aria-hidden="true"></div>
-    <div class="hero-bg-glow" aria-hidden="true"></div>
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="eyebrow">Game Design Portfolio · 2026</div>
+      <h1>陈岳钧</h1>
+      <p class="hero-lead">游戏剧情 / 文案策划。写人设、写台本、提需求，再把它们落进游戏里。</p>
+      <div class="hero-stats">
+        <div class="stat"><b data-count="ssr">65</b><span>SSR 人物设计档案</span></div>
+        <div class="stat"><b data-count="lines">631</b><span>句配音台本 · 可试听</span></div>
+        <div class="stat"><b data-count="docs">63</b><span>份人设 / 需求 / 策划文档</span></div>
+        <div class="stat"><b>4</b><span>个独立分区 · 2 商业 + 2 独立</span></div>
+      </div>
 
-    <div class="container hero-grid">
-      <div>
-        <div class="hero-tag">GAME DESIGN PORTFOLIO · 叙事 · 体验 · 系统</div>
-        <h1 class="hero-title">
-          叙事人设 × <span class="accent-gold">新手体验</span><br />
-          与系统架构实战拆解
-        </h1>
-        <p class="hero-lead">
-          收录 <strong>4 款真实项目</strong>（2 款商业化 RPG + 2 款个人独立项目）的一手策划设计与实机落地案例——覆盖
-          <strong>六系 65 位 SSR 商业级人设建档</strong>、<strong>前 30 分钟强制引导重构与线上老号零损迁移</strong>、
-          <strong>黄金前 30 秒破框动态漫管线</strong>，以及<strong>千年家族数值重做与像素 MCN 模拟经营全栈自研</strong>。
-        </p>
+      <!-- 4-Project Directory -->
+      <div class="proj-index">
+        <a class="proj-pill" href="#p-fz">
+          <div class="top"><span>01</span><span class="tag">商业已上线</span></div>
+          <b>风之痕迹</b>
+          <span>二次元奇幻 RPG · 65 SSR、13 人日语配音与 28 份需求设定</span>
+        </a>
+        <a class="proj-pill" href="#p-xx">
+          <div class="top"><span>02</span><span class="tag">商业在研</span></div>
+          <b>国风 MMO 手游</b>
+          <span>在研项目 · 11 支破框动态漫、5 人中文配音与 28 份设定需求</span>
+        </a>
+        <a class="proj-pill" href="#p-fam">
+          <div class="top"><span>03</span><span class="tag">个人独立</span></div>
+          <b>万世仙谱</b>
+          <span>修仙家族模拟经营 · APK / H5、水墨原画与 3 份策划数值案</span>
+        </a>
+        <a class="proj-pill" href="#p-mcn">
+          <div class="top"><span>04</span><span class="tag">个人独立</span></div>
+          <b>星海 MCN</b>
+          <span>像素老板桌面经营 · 4.4 万行原型与 4 份系统数值规格案</span>
+        </a>
+      </div>
 
-        <div class="hero-cta-row">
-          <a href="#ch-character" class="btn-primary">探索六系 SSR 互动档案 →</a>
-          <a href="#ch-onboarding" class="btn-ghost">查看新手引导与迁移拆解</a>
+      <div class="hero-cast" id="heroCast"></div>
+    </div>
+  </section>
+
+  <!-- ==================== PROJECT 01: 风之痕迹 ==================== -->
+  <section class="chapter" id="p-fz">
+    <div class="wrap">
+      <div class="chapter-banner">
+        <div>
+          <div class="num">PROJECT 01 · 商业项目 · 已上线 / 海外发行</div>
+          <h2>风之痕迹</h2>
+          <div class="genre">二次元奇幻回合制 RPG · 人物建档、配音导演、主线迁移与商业化包装</div>
         </div>
-
-        <div class="hero-metrics">
-          <div class="metric-item">
-            <div class="metric-num">65</div>
-            <div class="metric-label">六系 SSR 商业级人物设计档案建制</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-num">110 / 329</div>
-            <div class="metric-label">引导组 / 引导步与线上零损迁移方案</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-num">4 款</div>
-            <div class="metric-label">二次元 / 修仙 / 家族模拟 / 像素 MCN 跨品类实战</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-num">4.4 万行</div>
-            <div class="metric-label">独立像素 MCN 可玩原型与 30 角色动作质检管线</div>
-          </div>
+        <div class="chapter-kpis">
+          <div><b>65</b><span>六系 SSR 人物设计档案</span></div>
+          <div><b>13 人</b><span>中日双语台本 · 日语配音</span></div>
+          <div><b data-proj-docs="fz">28</b><span>份角色 / BOSS / UI 与程序需求</span></div>
         </div>
       </div>
 
-      <!-- Layered Multi-Genre Art Triptych -->
-      <div class="hero-visual">
-        <div class="hero-frame tall" data-zoomable data-caption="《风之痕迹》暗属性 SSR · 采佩什（前嘉诺德帝国游击指挥官）">
-          <img class="portrait-fit" src="assets/ssr_dark_cepes.webp" alt="风之痕迹 采佩什立绘" />
-          <div class="frame-caption">
-            <strong>《风之痕迹》人设档案</strong>
-            <span>65 SSR</span>
-          </div>
+      <div class="sub">
+        <div class="sub-head">
+          <div><h3>角色人设档案（65 位 SSR）</h3><div class="sub-note">点击立绘查看四维人格锚点、关系网、公开档案与配音台词</div></div>
+          <div class="chips" id="elFilter"></div>
         </div>
-        <div class="hero-frame xianxia" data-zoomable data-caption="《棒槌修仙》核心角色 · 白清心（太玄剑宗内门师姐）">
-          <img class="portrait-fit" src="assets/xx_baiqingxin.webp" alt="棒槌修仙 白清心立绘" />
-          <div class="frame-caption">
-            <strong>《棒槌修仙》叙事</strong>
-            <span>COMIC</span>
-          </div>
+        <div class="ssr-grid" id="ssrGrid"></div>
+      </div>
+
+      <div class="sub">
+        <div class="sub-head">
+          <div><h3>角色台本 · 日语配音</h3><div class="sub-note">13 名角色中日双语台本与录音逐句对齐，点 ▶ 试听或连播</div></div>
         </div>
-        <div class="hero-frame" data-zoomable data-caption="《万世仙谱》水墨事件原画 · 举族飞升">
-          <img class="cover-fit" src="assets/fam_ev_ascension.webp" alt="万世仙谱 飞升水墨原画" />
-          <div class="frame-caption">
-            <strong>《万世仙谱》独立全案</strong>
-            <span>APK / H5</span>
-          </div>
+        <div class="studio" id="studio-fz"></div>
+      </div>
+
+      <div class="sub">
+        <div class="sub-head">
+          <div><h3>需求与设定文档</h3><div class="sub-note">角色 / BOSS / 皮肤 / 武器、活动 UI 包装、程序需求单与世界观原稿</div></div>
+          <div class="chips" id="fzFilter"></div>
+        </div>
+        <div class="doc-grid" id="fzDocs"></div>
+      </div>
+
+      <div class="sub">
+        <div class="sub-head">
+          <div><h3>活动海报与 UI 视觉</h3><div class="sub-note">点击大图预览</div></div>
+        </div>
+        <div class="p-gallery cols-4">
+          <figure class="wide" data-zoom="assets/fz_anniversary_wheel_4screens.webp"><div class="g-ph"><img src="assets/fz_anniversary_wheel_4screens.webp" alt="" loading="lazy"></div><figcaption>周年庆转盘 UI 包装（4 联屏）</figcaption></figure>
+          <figure data-zoom="assets/landed/fz-ui-summer-wheel.webp"><div class="g-ph"><img src="assets/landed/fz-ui-summer-wheel.webp" alt="" loading="lazy"></div><figcaption>夏日转盘 UI 包装</figcaption></figure>
+          <figure data-zoom="assets/landed/fz-ui-halfanniv-wheel.webp"><div class="g-ph"><img src="assets/landed/fz-ui-halfanniv-wheel.webp" alt="" loading="lazy"></div><figcaption>半周年转盘 UI 包装</figcaption></figure>
+          <figure data-zoom="assets/landed/fz-poster-duanwu.webp"><div class="g-ph"><img src="assets/landed/fz-poster-duanwu.webp" alt="" loading="lazy"></div><figcaption>端午活动海报视觉</figcaption></figure>
+          <figure data-zoom="assets/landed/fz-poster-orpheus.webp"><div class="g-ph"><img src="assets/landed/fz-poster-orpheus.webp" alt="" loading="lazy"></div><figcaption>无终冥土 · 俄耳浦斯海报</figcaption></figure>
+          <figure data-zoom="assets/landed/fz-pantafika-poster.webp"><div class="g-ph"><img src="assets/landed/fz-pantafika-poster.webp" alt="" loading="lazy"></div><figcaption>永劫魇主 · 潘塔菲卡海报</figcaption></figure>
+          <figure data-zoom="assets/landed/fz-milaoluo-poster.webp"><div class="g-ph"><img src="assets/landed/fz-milaoluo-poster.webp" alt="" loading="lazy"></div><figcaption>晨昏逆种 · 米劳罗海报</figcaption></figure>
+          <figure class="wide" data-zoom="assets/fz_world_map.webp"><div class="g-ph"><img src="assets/fz_world_map.webp" alt="" loading="lazy"></div><figcaption>大世界区域地图</figcaption></figure>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== PROJECT OVERVIEW MATRIX ==================== -->
-  <section id="overview" class="section-light">
-    <div class="container">
-      <div class="chapter-header">
+  <!-- ==================== PROJECT 02: 在研项目 · 国风 MMO 手游 ==================== -->
+  <section class="chapter alt" id="p-xx">
+    <div class="wrap">
+      <div class="chapter-banner">
         <div>
-          <div class="chapter-kicker">EXECUTIVE OVERVIEW · 作品索引</div>
-          <h2 class="chapter-title">四大实战项目与核心策划交付物</h2>
+          <div class="num">PROJECT 02 · 商业在研项目 · 剧情演出与配置</div>
+          <h2>国风 MMO 手游<span class="ch-tag">在研项目</span></h2>
+          <div class="genre">竖屏国风 MMO 手游 · 剧情演出编排、破框动态漫、配音统筹与角色 / BOSS 美术需求</div>
         </div>
-        <p class="chapter-desc">
-          所有拆解均基于真实工程配置、策划原案、程序需求单与实机美术素材，聚焦「问题诊断 → 结构拆解 → 工程协同 → 验证闭环」。
-        </p>
-      </div>
-
-      <div class="project-grid">
-        <article class="project-card">
-          <div class="project-top">
-            <span class="pill pill-commercial">商业项目</span>
-            <span class="project-num">P·01</span>
-          </div>
-          <h3>风之痕迹</h3>
-          <div class="project-genre">二次元奇幻回合制 RPG · 商业化上线 / 海外发行</div>
-          <p>主导六系 65 位 SSR 人物工业化建档、新手前 30 分钟强制引导链重做、线上老号零损迁移及唯一奖励防重发方案、源码级体验需求单与周年庆 UI 包装。</p>
-          <div class="project-tags">
-            <span class="mini-tag">65 位 SSR 人设</span>
-            <span class="mini-tag">新手强制引导</span>
-            <span class="mini-tag">主线零损迁移</span>
-            <span class="mini-tag">周年转盘包装</span>
-          </div>
-          <a href="#ch-character" class="project-jump">查看人设与引导拆解 →</a>
-        </article>
-
-        <article class="project-card">
-          <div class="project-top">
-            <span class="pill pill-commercial">商业项目</span>
-            <span class="project-num">P·02</span>
-          </div>
-          <h3>棒槌修仙</h3>
-          <div class="project-genre">国风轻喜剧修仙 RPG · 叙事资料库 &amp; 实机演出</div>
-          <p>搭建「依据溯源 + 写作边界」群像人设资料库，落地《最强祖师》感双层破框开局动态漫管线，并梳理 19 步新手主线功能节奏与防卡死完成口径。</p>
-          <div class="project-tags">
-            <span class="mini-tag">群像关系图谱</span>
-            <span class="mini-tag">破框动态漫</span>
-            <span class="mini-tag">19 步防卡死口径</span>
-            <span class="mini-tag">技能演出</span>
-          </div>
-          <a href="#ch-comic" class="project-jump">查看动态漫与新手链 →</a>
-        </article>
-
-        <article class="project-card">
-          <div class="project-top">
-            <span class="pill pill-indie">个人独立</span>
-            <span class="project-num">P·03</span>
-          </div>
-          <h3>万世仙谱：纪元传承</h3>
-          <div class="project-genre">修仙家族模拟经营 · 已出 APK / TapTap H5 / 软著</div>
-          <p>独立设计「一套底层引擎 + 多世界观剧本」数据驱动架构；完成 800~1000 年底蕴经济数值重做，以及 6 通道统一事件引擎与 4 道防刷屏护栏。</p>
-          <div class="project-tags">
-            <span class="mini-tag">多世界观架构</span>
-            <span class="mini-tag">千年数值重做</span>
-            <span class="mini-tag">6 通道事件链</span>
-          </div>
-          <a href="#ch-indie" class="project-jump">查看系统与数值拆解 →</a>
-        </article>
-
-        <article class="project-card">
-          <div class="project-top">
-            <span class="pill pill-indie">个人独立</span>
-            <span class="project-num">P·04</span>
-          </div>
-          <h3>星海 MCN</h3>
-          <div class="project-genre">像素风老板桌面模拟经营 · React/TS 4.4万行可玩原型</div>
-          <p>独立设计 50 人双层架构（一线团队 × 五大中台一岗两用）、六维能力与词条联动及三阶段收支验算；并全栈落地复古桌面 OS、11 仿真行业网站与 30 角色 44 帧像素质检管线。</p>
-          <div class="project-tags">
-            <span class="mini-tag">50 人双层架构</span>
-            <span class="mini-tag">六维×词条数值</span>
-            <span class="mini-tag">复古像素桌面 OS</span>
-            <span class="mini-tag">2.5D 像素管线</span>
-          </div>
-          <a href="#mcn-section" class="project-jump">查看系统与像素管线 →</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== CHAPTER 01: CHARACTER DESIGN ==================== -->
-  <section id="ch-character" class="section-ivory-alt">
-    <div class="container">
-      <div class="chapter-header">
-        <div>
-          <div class="chapter-kicker">CHAPTER 01 · CHARACTER ARCHITECTURE</div>
-          <h2 class="chapter-title">角色人设方法论与工业化建档</h2>
-        </div>
-        <p class="chapter-desc">
-          商业人设不是孤立的散文，而是同时驱动<strong>剧情文案、立绘美术、配音导演与技能演出</strong>的统一语义规范。以下拆解《风之痕迹》与《棒槌修仙》两套截然不同的人设工程体系。
-        </p>
-      </div>
-
-      <!-- 1A Methodology -->
-      <div class="sub-heading">
-        <span class="sub-badge">CASE 1A · 风之痕迹</span>
-        <span>六系 65 位 SSR「双层档案 + 声演矩阵」工业化体系</span>
-      </div>
-
-      <div class="method-grid">
-        <div class="method-card">
-          <div class="method-step">LAYER 01 · 内部锚定层（不直接对玩家公开）</div>
-          <h4>四维人格锚点，消灭多团队理解偏差</h4>
-          <p>将每名角色拆解为<strong>外在表现 / 内在核心 / 反差萌 / 对待玩家态度</strong> 4 个硬性维度。美术抓“外在视觉符号”、文案抓“内在与反差”、主线抓“对主角关系弧光”，外加势力关系表与版本变更留痕。</p>
-        </div>
-        <div class="method-card">
-          <div class="method-step">LAYER 02 · 玩家公开层（按好感/阶段递进）</div>
-          <h4>表层悬念钩子 → 进阶身份反转</h4>
-          <p><strong>档案 1</strong> 负责建立第一眼辨识度与悬念（如索菲亚的“清纯修女感 × 邪能魔法”）；<strong>档案 2/3</strong> 随养成解锁真相与宿命（前圆环特务临阵倒戈、后天天使的苍穹之冠隐忧），赋予抽卡养成长期叙事回报。</p>
-        </div>
-        <div class="method-card">
-          <div class="method-step">LAYER 03 · 声质导演与战斗语音矩阵</div>
-          <h4>从声线气质到 20+ 场景台词精确落点</h4>
-          <p>每份档案附带<strong>声质指导说明</strong>（音色、语速、战斗/日常反差），覆盖抽卡加入、开战、技能 1~3、奥义、SA/DA/TA/QA 连击、受击、濒死、获救、突破全事件，直接交付配音导演进棚录制。</p>
+        <div class="chapter-kpis">
+          <div><b>11 支</b><span>水墨破框动态漫</span></div>
+          <div><b>306 句</b><span>5 名角色主线中文配音</span></div>
+          <div><b data-proj-docs="xx">28</b><span>份角色 / BOSS 设定与动作需求</span></div>
         </div>
       </div>
 
-      <!-- Interactive 6-Element SSR Stage -->
-      <div class="ssr-stage-wrap">
-        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:14px;">
-          <div>
-            <div style="font-family:var(--font-mono);font-size:11.5px;letter-spacing:0.12em;color:var(--gold-bright);">INTERACTIVE DOSSIER GALLERY · 点击切换六大属性代表 SSR</div>
-            <div style="font-size:13.5px;color:var(--obs-muted);margin-top:2px;">精选 8 位代表角色真实立绘与档案原文（点击立绘可全屏放大检视）</div>
-          </div>
-          <span class="sub-badge">真实工程立绘 × 原档结构化拆解</span>
+      <div class="sub">
+        <div class="sub-head">
+          <div><h3>水墨破框动态漫</h3><div class="sub-note">分镜文案、镜头节奏与音频统筹（滚动自动静音播放）</div></div>
         </div>
-
-        <div id="ssrSelector" class="ssr-selector"></div>
-
-        <div class="ssr-main">
-          <div id="ssrPortraitBox" class="ssr-portrait-box">
-            <div class="ssr-portrait-top">
-              <span id="ssrIdChip" class="ssr-id-chip">ID · 1001 · SSR</span>
-              <span id="ssrElemChip" class="ssr-elem-chip">火属性</span>
-            </div>
-            <div class="ssr-portrait-img-wrap" data-zoomable>
-              <img id="ssrPortraitImg" src="assets/ssr_fire_sophia.webp" alt="角色立绘" />
-            </div>
-            <div class="ssr-portrait-foot">
-              <h3 class="ssr-char-name">
-                <span id="ssrCharName">索菲亚</span>
-                <span id="ssrCharEn" class="ssr-char-en">Sophia</span>
-              </h3>
-              <p id="ssrCharRole" class="ssr-char-role">兰顿冒险小队成员 / 前圆环教派特务</p>
-            </div>
-          </div>
-
-          <div class="ssr-dossier">
-            <div id="ssrMetaStrip" class="ssr-meta-strip"></div>
-
-            <div id="ssrSubTabs" class="sub-tabs">
-              <button class="sub-tab-btn active" data-tab="internal">内部设定层（4维锚点）</button>
-              <button class="sub-tab-btn" data-tab="public">玩家公开层（档案递进）</button>
-              <button class="sub-tab-btn" data-tab="voice">声质导演 &amp; 核心台词</button>
-            </div>
-
-            <div id="ssrPanelBody" class="ssr-panel-body"></div>
-          </div>
-        </div>
-
-        <div class="dist-bar-wrap">
-          <div class="dist-title"><strong>全量建档规模统计：</strong>已按同一模板沉淀 <strong>65 份</strong> 六系 SSR 独立人物设计档案（含角色定位、关系网与配音表）</div>
-          <div class="dist-pills">
-            <span class="dist-pill" style="border-color:rgba(229,90,60,0.45);">火属性 · 14</span>
-            <span class="dist-pill" style="border-color:rgba(47,163,124,0.45);">风属性 · 15</span>
-            <span class="dist-pill" style="border-color:rgba(59,142,224,0.45);">水属性 · 13</span>
-            <span class="dist-pill" style="border-color:rgba(202,146,56,0.45);">土属性 · 13</span>
-            <span class="dist-pill" style="border-color:rgba(232,186,64,0.45);">光属性 · 5</span>
-            <span class="dist-pill" style="border-color:rgba(155,107,242,0.45);">暗属性 · 5</span>
-          </div>
-        </div>
+        <div class="comic-rail" id="comicRail"></div>
       </div>
 
-      <!-- 1B 棒槌修仙 Relationship Graph & Boundary Governance -->
-      <div class="sub-heading">
-        <span class="sub-badge">CASE 1B · 棒槌修仙</span>
-        <span>群像冲突网与「依据溯源 + 写作边界」叙事资料库</span>
+      <div class="sub">
+        <div class="sub-head">
+          <div><h3>核心群像档案</h3><div class="sub-note">依据溯源 + 写作边界的人物资料库，带 ♪ 角色可直接试听主线配音</div></div>
+        </div>
+        <div class="cast-row" id="xxCast"></div>
       </div>
 
-      <div class="cast-layout">
-        <!-- SVG Relationship Diagram -->
-        <div class="diagram-card">
-          <h4>四维阵营冲突与核心人物关系拓扑</h4>
-          <p class="diagram-sub">所有性格与关系严格锚定剧情 1.0 原文行号，区分「实装出场」与「仅提及」，并隔离“受救者误认（周诗瑶误认魏龙）”等主客观认知差异。</p>
-
-          <div class="svg-box">
-            <svg viewBox="0 0 680 450" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="棒槌修仙核心人物关系图">
-              <defs>
-                <marker id="arr-jade" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F7A66"/>
-                </marker>
-                <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#C43D2B"/>
-                </marker>
-                <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#B8862D"/>
-                </marker>
-                <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A5699"/>
-                </marker>
-              </defs>
-
-              <!-- Faction Zones -->
-              <rect x="12" y="12" width="194" height="184" rx="14" fill="#F2F7F5" stroke="#B7D7CE" stroke-dasharray="4 3"/>
-              <text x="24" y="33" font-size="11" font-weight="700" fill="#1F7A66">正道恩情与机缘线</text>
-
-              <rect x="468" y="12" width="200" height="224" rx="14" fill="#FDF3F1" stroke="#EABDB6" stroke-dasharray="4 3"/>
-              <text x="480" y="33" font-size="11" font-weight="700" fill="#C43D2B">北脉压迫 &amp; 灵药堂阴谋链</text>
-
-              <rect x="12" y="216" width="388" height="222" rx="14" fill="#FAF6EC" stroke="#E4D2AC" stroke-dasharray="4 3"/>
-              <text x="24" y="237" font-size="11" font-weight="700" fill="#9A6E1E">核心伴侣 / 灵田与丹道引擎</text>
-
-              <rect x="468" y="256" width="200" height="182" rx="14" fill="#F3F5FA" stroke="#C5CFE8" stroke-dasharray="4 3"/>
-              <text x="480" y="277" font-size="11" font-weight="700" fill="#3A5699">外派灭口 &amp; 森林营救喜剧线</text>
-
-              <!-- Edges -->
-              <path d="M 284 150 L 188 92" stroke="#1F7A66" stroke-width="1.8" marker-end="url(#arr-jade)"/>
-              <path d="M 278 174 L 188 158" stroke="#1F7A66" stroke-width="1.6" marker-end="url(#arr-jade)"/>
-              <path d="M 282 198 L 190 278" stroke="#B8862D" stroke-width="2" marker-end="url(#arr-gold)"/>
-              <path d="M 110 318 L 110 364" stroke="#C43D2B" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr-red)"/>
-              <path d="M 326 206 L 306 346" stroke="#B8862D" stroke-width="2" marker-end="url(#arr-gold)"/>
-              <path d="M 388 154 L 484 102" stroke="#C43D2B" stroke-width="2" marker-end="url(#arr-red)"/>
-              <path d="M 392 178 L 484 192" stroke="#C43D2B" stroke-width="2" marker-end="url(#arr-red)"/>
-              <path d="M 568 172 L 568 126" stroke="#C43D2B" stroke-width="1.5" marker-end="url(#arr-red)"/>
-              <path d="M 568 220 L 568 292" stroke="#C43D2B" stroke-width="1.5" stroke-dasharray="4 2" marker-end="url(#arr-red)"/>
-              <path d="M 384 202 L 486 378" stroke="#3A5699" stroke-width="1.8" marker-end="url(#arr-indigo)"/>
-
-              <!-- Clean Edge Labels with White Halo -->
-              <g style="paint-order:stroke;stroke:#FFFFFF;stroke-width:5px;stroke-linejoin:round;font-size:10.5px;font-weight:600;">
-                <text x="236" y="114" text-anchor="middle" fill="#1F7A66">互救 / 赠灵卵</text>
-                <text x="235" y="162" text-anchor="middle" fill="#1F7A66">误认天劫赐别院</text>
-                <text x="234" y="250" text-anchor="middle" fill="#9A6E1E">异血救治 / 灵田</text>
-                <text x="118" y="346" fill="#C43D2B">苏家灭门仇敌</text>
-                <text x="318" y="286" text-anchor="middle" fill="#9A6E1E">精血交易 / 丹师</text>
-                <text x="435" y="118" text-anchor="middle" fill="#C43D2B">勒索 / 反杀</text>
-                <text x="436" y="182" text-anchor="middle" fill="#C43D2B">丹炉 / 三品对赌</text>
-                <text x="576" y="152" fill="#C43D2B">凝气丹收买</text>
-                <text x="576" y="248" fill="#C43D2B">外派灭口</text>
-                <text x="436" y="308" text-anchor="middle" fill="#3A5699">冒名“魏龙”相救</text>
-              </g>
-
-              <!-- Center Player -->
-              <rect x="278" y="144" width="114" height="62" rx="14" fill="#171614" stroke="#E5BE67" stroke-width="2.5"/>
-              <text x="335" y="171" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">主角 Player</text>
-              <text x="335" y="191" text-anchor="middle" font-size="10.5" fill="#E5BE67">机灵 · 财迷 · 护短</text>
-
-              <!-- Bai Qingxin -->
-              <rect x="28" y="50" width="160" height="50" rx="10" fill="#FFFFFF" stroke="#1F7A66" stroke-width="1.6"/>
-              <text x="108" y="72" text-anchor="middle" font-size="13.5" font-weight="700" fill="#171614">白清心</text>
-              <text x="108" y="90" text-anchor="middle" font-size="10" fill="#57534E">内门师姐 · 重因果守宗规</text>
-
-              <!-- Tianjianzi -->
-              <rect x="28" y="124" width="160" height="50" rx="10" fill="#FFFFFF" stroke="#1F7A66" stroke-width="1.4"/>
-              <text x="108" y="146" text-anchor="middle" font-size="13.5" font-weight="700" fill="#171614">天剑子（太上）</text>
-              <text x="108" y="164" text-anchor="middle" font-size="10" fill="#57534E">惜才补偿 · 赐西风别院</text>
-
-              <!-- Su Yimo -->
-              <rect x="28" y="262" width="164" height="54" rx="10" fill="#FFFFFF" stroke="#B8862D" stroke-width="1.8"/>
-              <text x="110" y="285" text-anchor="middle" font-size="13.5" font-weight="700" fill="#171614">苏遗墨</text>
-              <text x="110" y="303" text-anchor="middle" font-size="10" fill="#57534E">须弥瓶原主 · 温柔坚韧</text>
-
-              <!-- Danding Elder -->
-              <rect x="28" y="366" width="164" height="48" rx="10" fill="#FDF3F1" stroke="#C43D2B" stroke-width="1.3"/>
-              <text x="110" y="388" text-anchor="middle" font-size="12.5" font-weight="700" fill="#9E2A1C">丹鼎门金丹长老</text>
-              <text x="110" y="405" text-anchor="middle" font-size="9.5" fill="#7C4A43">后续复仇主线终极仇敌</text>
-
-              <!-- Lu Lao -->
-              <rect x="224" y="348" width="160" height="60" rx="10" fill="#FFFFFF" stroke="#B8862D" stroke-width="1.8"/>
-              <text x="304" y="373" text-anchor="middle" font-size="13.5" font-weight="700" fill="#171614">炉老 &amp; 通灵小剑</text>
-              <text x="304" y="393" text-anchor="middle" font-size="10" fill="#57534E">大丹神君残魄 · 毒舌博学</text>
-
-              <!-- Zhang Han -->
-              <rect x="486" y="68" width="164" height="54" rx="10" fill="#FFFFFF" stroke="#C43D2B" stroke-width="1.6"/>
-              <text x="568" y="91" text-anchor="middle" font-size="13.5" font-weight="700" fill="#171614">张寒（北脉）</text>
-              <text x="568" y="109" text-anchor="middle" font-size="10" fill="#57534E">贪婪滥权 · 早期直接靶点</text>
-
-              <!-- Zhang Xuan -->
-              <rect x="486" y="172" width="164" height="48" rx="10" fill="#FFFFFF" stroke="#C43D2B" stroke-width="1.6"/>
-              <text x="568" y="193" text-anchor="middle" font-size="13.5" font-weight="700" fill="#171614">张轩（丹楼世家）</text>
-              <text x="568" y="210" text-anchor="middle" font-size="10" fill="#57534E">父张丹青 / 祖父丹楼宿老</text>
-
-              <!-- Wei Long -->
-              <rect x="486" y="294" width="164" height="48" rx="10" fill="#FFFFFF" stroke="#3A5699" stroke-width="1.4"/>
-              <text x="568" y="315" text-anchor="middle" font-size="12.5" font-weight="700" fill="#171614">魏龙 → 张三/李四/王五</text>
-              <text x="568" y="332" text-anchor="middle" font-size="9.5" fill="#57534E">外派坤元国 · 层层灭口链</text>
-
-              <!-- Zhou Shiyao -->
-              <rect x="486" y="362" width="164" height="52" rx="10" fill="#FFFFFF" stroke="#3A5699" stroke-width="1.6"/>
-              <text x="568" y="384" text-anchor="middle" font-size="13.5" font-weight="700" fill="#171614">周诗瑶（柳玉笛徒）</text>
-              <text x="568" y="402" text-anchor="middle" font-size="10" fill="#57534E">天真阔绰 · 火符打火蟒</text>
-            </svg>
-          </div>
+      <div class="sub">
+        <div class="sub-head">
+          <div><h3>角色 / BOSS / 异兽设定与美术需求</h3><div class="sub-note">含概念定调图、立绘稿、像素造型与动作参考视频</div></div>
+          <div class="chips" id="xxFilter"></div>
         </div>
+        <div class="doc-grid" id="xxDocs"></div>
+      </div>
 
-        <!-- Interactive 6-Cast Cards + Boundary Notes -->
-        <div>
-          <div id="xxCastGrid" class="cast-grid"></div>
-          <div id="xxCastDetail" class="cast-detail-box"></div>
+      <div class="sub">
+        <div class="sub-head">
+          <div><h3>主线台本 · 中文配音</h3><div class="sub-note">5 名核心角色主线与动态漫配音，附语气备注</div></div>
+        </div>
+        <div class="studio" id="studio-xx"></div>
+      </div>
+
+      <div class="sub">
+        <div class="sub-head">
+          <div><h3>演出与概念画面</h3><div class="sub-note">点击大图预览</div></div>
+        </div>
+        <div class="p-gallery cols-2">
+          <figure data-zoom="assets/landed/xx-suanni.webp"><div class="g-ph"><img src="assets/landed/xx-suanni.webp" alt="" loading="lazy"></div><figcaption>业火狻猊 · 水墨风概念定调</figcaption></figure>
+          <figure data-zoom="assets/xx_battle_zhoushiyao.webp"><div class="g-ph"><img src="assets/xx_battle_zhoushiyao.webp" alt="" loading="lazy"></div><figcaption>战斗技能演出预览</figcaption></figure>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== CHAPTER 02: ONBOARDING, SPECS & MIGRATION ==================== -->
-  <section id="ch-onboarding" class="section-light">
-    <div class="container">
-      <div class="chapter-header">
+  <!-- ==================== PROJECT 03: 万世仙谱 ==================== -->
+  <section class="chapter" id="p-fam">
+    <div class="wrap">
+      <div class="chapter-banner">
         <div>
-          <div class="chapter-kicker">CHAPTER 02 · ONBOARDING &amp; LIVE-OPS MIGRATION</div>
-          <h2 class="chapter-title">《风之痕迹》新手引导重构、源码级需求与老号零损迁移</h2>
+          <div class="num">PROJECT 03 · 个人独立项目 · APK / TapTap H5</div>
+          <h2>万世仙谱：纪元传承</h2>
+          <div class="genre">修仙家族模拟经营 · 独立完成世界观架构、千年经济重做、事件引擎与出包</div>
         </div>
-        <p class="chapter-desc">
-          好的新手引导不是“把按钮全都手把手点一遍”，而是控制认知坡度、削减首 5 分钟干扰噪音，并在大规模改版时确保线上老玩家数据绝对安全。
-        </p>
-      </div>
-
-      <!-- 2A Teaching Ladder -->
-      <div class="sub-heading">
-        <span class="sub-badge">PART 2A · 认知分层</span>
-        <span>110 组 / 329 步引导体系的四阶递进与体验减法</span>
-      </div>
-
-      <div class="ladder-grid">
-        <div class="ladder-card">
-          <div class="ladder-ids">GUIDE 1001–1005 / 5001–5013</div>
-          <h4>L1 · 核心战斗机制阶梯</h4>
-          <ul class="ladder-list">
-            <li><strong>基础循环：</strong>回合攻击(1001) → 敌方蓄能点预警(1002/5001)</li>
-            <li><strong>深度策略：</strong>怒气狂暴与破防易伤(1003–1004)</li>
-            <li><strong>爽感爆发：</strong>夏迪削能/治疗/勇者契约 → 主角奥义连携爆破(5003–5010) → 蕾欧娜 80% 减伤盾(5013)</li>
-          </ul>
-        </div>
-        <div class="ladder-card c2">
-          <div class="ladder-ids">GUIDE 1011–1018</div>
-          <h4>L2 · 战力编队与养成闭环</h4>
-          <ul class="ladder-list">
-            <li>获得「马琳提卡」主手装备至武器盘(1011)</li>
-            <li>副手武器盘扩展属性认知(1012)</li>
-            <li>小精灵夏迪入队编队上阵(1013)</li>
-            <li>魔物伙伴系统解锁与槽位配置(1018)</li>
-          </ul>
-        </div>
-        <div class="ladder-card c3">
-          <div class="ladder-ids">GUIDE 1019（10 步精调）</div>
-          <h4>L3 · 祈愿星球仪与卡池认知</h4>
-          <ul class="ladder-list">
-            <li>拆解友情卡池（战斗获取友情点，低概率出 SSR）与限定卡池核心差异</li>
-            <li>精细调优提示锚点偏移、气泡防遮挡与点击锁时机</li>
-            <li>自然承接首次免费十连与全屏 SSR 高光演出</li>
-          </ul>
-        </div>
-        <div class="ladder-card c4">
-          <div class="ladder-ids">GUIDE 1038 / 1041 / 1006</div>
-          <h4>L4 · 探索留存与社交扩圈</h4>
-          <ul class="ladder-list">
-            <li>任务追踪一键自动寻路降低迷路流失(1006)</li>
-            <li>首领传送创建房间 + 世界聊天跨服救援(1038)</li>
-            <li>大世界菜单 → 图鉴点亮伙伴/武器/魔物全局增益(1041)</li>
-          </ul>
+        <div class="chapter-kpis">
+          <div><b>1 × 4</b><span>一套引擎承载四种世界观剧本</span></div>
+          <div><b>1000 年</b><span>25–30 代长线经济数值重做</span></div>
+          <div><b>6 通道</b><span>统一事件引擎与防刷屏护栏</span></div>
         </div>
       </div>
 
-      <!-- Design Principle Spotlight with Real NPC Art -->
-      <div class="guide-npc-banner">
-        <div>
-          <h4>核心设计思想：「体验减法 × 延迟暴露」</h4>
-          <p>
-            在 2026-09 主线流程重构中，我们果断<strong>砍掉早期重复的“索菲亚强上阵 / 强装武器”机械点击</strong>，改为：
-            ① <strong>首战与狼人战默认开启自动战斗 + 隐藏多余按钮 + 开启技能倍速</strong>，让新玩家把注意力聚焦在妖精夏迪的治疗定位、蕾欧娜的 80% 护盾反制与叙事演出上；
-            ② 用<strong>全局 SSR 全屏获得演出</strong>替代冗长编队步骤，把“获得感”前移到黄金前 10 分钟。为实现这套体验，策划侧深入客户端 C# 源码排查根因并提报了以下 3 份解耦需求单：
-          </p>
+      <div class="sub">
+        <div class="sub-head">
+          <div><h3>舆图与水墨事件原画</h3><div class="sub-note">外疆地块沙盒与关键人生节点水墨事件（点击放大）</div></div>
         </div>
-        <div class="guide-npc-pair">
-          <div class="npc-mini-fig" data-zoomable data-caption="新手教学核心引导伙伴 · 夏迪（打乱节奏削蓄能 / 基础疗愈 / 勇者契约）">
-            <img src="assets/npc_xiadi.webp" alt="夏迪立绘" />
-            <span>夏迪 · 治疗与削能教学</span>
-          </div>
-          <div class="npc-mini-fig" data-zoomable data-caption="新手防御策略核心角色 · 蕾欧娜（勇敢架势：全队 80% 减伤护盾）">
-            <img src="assets/npc_leona.webp" alt="蕾欧娜立绘" />
-            <span>蕾欧娜 · 护盾反制教学</span>
-          </div>
+        <div class="p-gallery">
+          <figure class="wide" data-zoom="assets/fam_terrain_realm.webp"><div class="g-ph"><img src="assets/fam_terrain_realm.webp" alt="" loading="lazy"></div><figcaption>外疆大舆图</figcaption></figure>
+          <figure data-zoom="assets/fam_terrain_taohua.webp"><div class="g-ph"><img src="assets/fam_terrain_taohua.webp" alt="" loading="lazy"></div><figcaption>桃花地块</figcaption></figure>
+          <figure data-zoom="assets/fam_ev_ascension.webp"><div class="g-ph"><img src="assets/fam_ev_ascension.webp" alt="" loading="lazy"></div><figcaption>事件原画 · 举族飞升</figcaption></figure>
+          <figure data-zoom="assets/fam_ev_imperial.webp"><div class="g-ph"><img src="assets/fam_ev_imperial.webp" alt="" loading="lazy"></div><figcaption>事件原画 · 金榜殿试</figcaption></figure>
+          <figure data-zoom="assets/fam_ev_physique.webp"><div class="g-ph"><img src="assets/fam_ev_physique.webp" alt="" loading="lazy"></div><figcaption>事件原画 · 先天体质觉醒</figcaption></figure>
+          <figure class="wide" data-zoom="assets/fam_ev_vial.webp"><div class="g-ph"><img src="assets/fam_ev_vial.webp" alt="" loading="lazy"></div><figcaption>事件原画 · 机缘秘宝</figcaption></figure>
+          <figure data-zoom="assets/fam_ev_sword.webp"><div class="g-ph"><img src="assets/fam_ev_sword.webp" alt="" loading="lazy"></div><figcaption>事件原画 · 剑道奇遇</figcaption></figure>
         </div>
       </div>
 
-      <!-- 2B Three Source-Level Engineering Specs -->
-      <div class="sub-heading">
-        <span class="sub-badge">PART 2B · 工程协同力</span>
-        <span>深入客户端源码定位根因的 3 份核心体验需求单</span>
-      </div>
-
-      <div id="specTabs" class="light-tabs">
-        <button class="light-tab-btn active">需求单 01 · 自动战斗本场解耦</button>
-        <button class="light-tab-btn">需求单 02 · 剧情副本绕过门槛倍速</button>
-        <button class="light-tab-btn">需求单 03 · 非抽卡 SSR 队列全屏演出</button>
-      </div>
-      <div id="specContainer" class="spec-card"></div>
-
-      <!-- 2C Live-Ops Mainline Migration & Unique Reward Protection -->
-      <div class="sub-heading">
-        <span class="sub-badge">PART 2C · 线上风控</span>
-        <span>新旧主线大换血的「老号零损迁移 + 唯一奖励防重发」方案</span>
-      </div>
-
-      <div class="diagram-card">
-        <h4>新旧主线任务链拓扑重构与老号分流收口架构</h4>
-        <p class="diagram-sub">旧版 <code>10102–10109</code> + <code>10201</code> 整段替换为新版精简节奏链 <code>12102–12108</code> + <code>13101</code>；严防老号登录主线消失、卡死、重复领唯一角色/武器或整套重播强制引导。</p>
-
-        <div class="svg-box">
-          <svg viewBox="0 0 980 285" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="风之痕迹新旧主线迁移流程图">
-            <defs>
-              <marker id="m-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A3733"/>
-              </marker>
-              <marker id="m-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="#C43D2B"/>
-              </marker>
-              <marker id="m-jade" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="#1F7A66"/>
-              </marker>
-            </defs>
-
-            <!-- Row Labels -->
-            <text x="172" y="42" font-size="12" font-weight="700" fill="#9E2A1C">已废弃老主线链（待迁移老号）</text>
-            <text x="392" y="172" font-size="12" font-weight="700" fill="#1F7A66">新版精简主线链（新号 &amp; 迁移落点）</text>
-
-            <!-- Shared Start Node 10101 -->
-            <rect x="16" y="102" width="118" height="66" rx="12" fill="#171614" stroke="#E5BE67" stroke-width="2"/>
-            <text x="75" y="128" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">10101 创世纪</text>
-            <text x="75" y="146" text-anchor="middle" font-size="10.5" fill="#E5BE67">共同起点 (4步)</text>
-            <text x="75" y="160" text-anchor="middle" font-size="9.5" fill="#A9A39A">next → 12102</text>
-
-            <!-- Shared Merge Node 10202 -->
-            <rect x="844" y="102" width="122" height="66" rx="12" fill="#171614" stroke="#E5BE67" stroke-width="2"/>
-            <text x="905" y="128" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">10202 天降灾祸</text>
-            <text x="905" y="146" text-anchor="middle" font-size="10.5" fill="#E5BE67">新旧共同汇合</text>
-            <text x="905" y="160" text-anchor="middle" font-size="9.5" fill="#A9A39A">及之后原进度不变</text>
-
-            <!-- OLD CHAIN (TOP) -->
-            <rect x="172" y="54" width="368" height="46" rx="10" fill="#FDF3F1" stroke="#E0A59B" stroke-dasharray="5 3"/>
-            <text x="356" y="75" text-anchor="middle" font-size="12.5" font-weight="700" fill="#9E2A1C">老任务 10102–10109（8 任务 47 步骤）</text>
-            <text x="356" y="92" text-anchor="middle" font-size="10.5" fill="#7C4A43">侯府之女 → 初显实力 → 好奇代价 → 妖精之剑 → 旧命运之人/惑星之间</text>
-
-            <rect x="572" y="54" width="122" height="46" rx="10" fill="#FDF3F1" stroke="#E0A59B" stroke-dasharray="5 3"/>
-            <text x="633" y="75" text-anchor="middle" font-size="12" font-weight="700" fill="#9E2A1C">10201 前半</text>
-            <text x="633" y="92" text-anchor="middle" font-size="10" fill="#7C4A43">步骤 01~04</text>
-
-            <rect x="710" y="54" width="110" height="46" rx="10" fill="#FFF7E5" stroke="#D9A74A" stroke-width="1.6"/>
-            <text x="765" y="75" text-anchor="middle" font-size="12" font-weight="700" fill="#8C5D0E">1020105</text>
-            <text x="765" y="92" text-anchor="middle" font-size="10" fill="#8C5D0E">复用临界步</text>
-
-            <!-- NEW CHAIN (BOTTOM) -->
-            <rect x="172" y="182" width="486" height="58" rx="10" fill="#EFF8F5" stroke="#1F7A66" stroke-width="1.8"/>
-            <text x="415" y="205" text-anchor="middle" font-size="12.5" font-weight="700" fill="#145647">新链 12102 → 12103 → 12104 → 12105 → 12106 → 12107 → 12108</text>
-            <text x="415" y="226" text-anchor="middle" font-size="10.5" fill="#2A6E5E">神庙之中 · 传说之剑(马琳提卡/夏迪) · 惑星之间 · 花海 · 命运之人 · 兰顿三角 · 迪克/蕾欧娜</text>
-
-            <rect x="686" y="182" width="134" height="58" rx="10" fill="#EFF8F5" stroke="#1F7A66" stroke-width="1.8"/>
-            <text x="753" y="205" text-anchor="middle" font-size="12.5" font-weight="700" fill="#145647">13101 剑与往事</text>
-            <text x="753" y="226" text-anchor="middle" font-size="10.5" fill="#2A6E5E">7 步（复用 1020105）</text>
-
-            <!-- Normal Paths -->
-            <path d="M 134 152 Q 152 208 170 210" fill="none" stroke="#1F7A66" stroke-width="2" marker-end="url(#m-jade)"/>
-            <path d="M 658 211 L 684 211" fill="none" stroke="#1F7A66" stroke-width="2" marker-end="url(#m-jade)"/>
-            <path d="M 820 211 Q 835 208 844 156" fill="none" stroke="#1F7A66" stroke-width="2" marker-end="url(#m-jade)"/>
-
-            <!-- Migration Arrows -->
-            <!-- Old 10102-10109 -> New 12102 -->
-            <path d="M 320 100 C 320 138, 230 138, 230 180" fill="none" stroke="#C43D2B" stroke-width="2" marker-end="url(#m-red)"/>
-            <rect x="194" y="128" width="174" height="22" rx="6" fill="#FFFFFF" stroke="#E0A59B"/>
-            <text x="281" y="143" text-anchor="middle" font-size="10.5" font-weight="600" fill="#C43D2B">统一切至 12102/1210201</text>
-
-            <!-- Old 10201(01-04) -> New 13101 -->
-            <path d="M 633 100 C 633 142, 725 142, 725 180" fill="none" stroke="#C43D2B" stroke-width="2" marker-end="url(#m-red)"/>
-            <rect x="615" y="128" width="128" height="22" rx="6" fill="#FFFFFF" stroke="#E0A59B"/>
-            <text x="679" y="143" text-anchor="middle" font-size="10.5" font-weight="600" fill="#C43D2B">直入 13101 剑与往事</text>
-
-            <!-- 1020105 ongoing/done -> 10202 -->
-            <path d="M 820 77 Q 885 77 898 100" fill="none" stroke="#B8862D" stroke-width="2" marker-end="url(#m-dark)"/>
-            <text x="888" y="68" text-anchor="middle" font-size="10" font-weight="700" fill="#8C5D0E">进行中/已完成→直收 10202</text>
-
-            <!-- Warning Footer inside SVG -->
-            <rect x="16" y="254" width="950" height="24" rx="6" fill="#F2EDE4"/>
-            <text x="28" y="270" font-size="11" fill="#57534E">
-              关键防坑：旧 10108「命运之人」/ 旧 10109「惑星之间」与新 12106 / 12104 同名但叙事顺序已颠倒，禁止按名称映射；异常账号入兜底日志，确保零“断主线”。
-            </text>
-          </svg>
+      <div class="sub">
+        <div class="sub-head">
+          <div><h3>策划与数值文档</h3><div class="sub-note">完整设计原文，点击卡片阅读</div></div>
         </div>
-      </div>
-
-      <div class="two-col-eq">
-        <div class="diagram-card">
-          <h4>唯一性质奖励防重发审计（仅 3 步骤 / 4 物品）</h4>
-          <p class="diagram-sub">全量排查新链掉落表，锁定唯一角色（type=3）与武器（type=4），对比两套服务端拦截方案：</p>
-          <table class="data-table">
-            <thead>
-              <tr>
-                <th>新步骤 / Drop</th>
-                <th>唯一物品</th>
-                <th>老链原发放位</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><code>1210301</code> / 31210301</td>
-                <td>武器 #2005 马琳提卡</td>
-                <td>老 <code>1010703</code></td>
-              </tr>
-              <tr>
-                <td><code>1210303</code> / 31210303</td>
-                <td>角色 #2501 夏迪</td>
-                <td>老 <code>1010705</code></td>
-              </tr>
-              <tr>
-                <td><code>1210801</code> / 31210801</td>
-                <td>角色 #3801 迪克 + #4501 蕾欧娜</td>
-                <td>老 <code>1010401</code></td>
-              </tr>
-            </tbody>
-          </table>
-
-          <div class="compare-box">
-            <div class="opt-card recommended">
-              <h5 style="color:var(--jade);">✓ 方案 A：发奖入口持有校验（推荐）</h5>
-              <p>奖励发放路由按 <code>tbcard/tbweapon</code> 查已持有则跳过该唯一项，<strong>货币/普通道具照发</strong>；免维护硬编码清单，未来新表自动免疫。</p>
-            </div>
-            <div class="opt-card">
-              <h5>方案 B：迁移预置已领（不推荐独用）</h5>
-              <p>对老号直接标记 3 步骤已领奖——粒度过粗会连带吞掉老号重走新剧情应得的货币补偿，且清单需随配表手工同步。</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="diagram-card">
-          <h4>同批上线：4 项高频体验残留防坑清单</h4>
-          <p class="diagram-sub">站在玩家复登第一帧视角，提前把迁移脚本和客户端的表现侧副作用一次性收口：</p>
-          <table class="data-table">
-            <thead>
-              <tr>
-                <th style="width:95px;">风险点</th>
-                <th>问题现象与防坑要求</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>步骤 1020105</strong></td>
-                <td>奖励组 <code>41020105</code>；已做到/完成的老号直接收口至 <code>1020201</code>，严禁未接取时误置“进行中”或二次发奖。</td>
-              </tr>
-              <tr>
-                <td><strong>步骤 1210304</strong></td>
-                <td>配置带旧弹窗表现 <code>41010705</code>（无唯一实掉），迁移跳过此步的老号登录禁止补弹奖励动画。</td>
-              </tr>
-              <tr>
-                <td><strong>强制引导组</strong></td>
-                <td><code>1006 / 1011 / 1012 / 1013 / 1018 / 1019 / 2002</code> 迁移跳过时严禁整套重播，步骤 <code>1210302</code> 功能开放表现不重弹。</td>
-              </tr>
-              <tr>
-                <td><strong>老触发残留</strong></td>
-                <td>老步骤 <code>1010701</code> 存有剧情触发器，迁移脚本严禁将其状态回写为“进行中”造成循环播放。</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+        <div class="doc-grid" id="famDocs"></div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== CHAPTER 03: 棒槌修仙 DYNAMIC COMIC & 19-STEP FLOW ==================== -->
-  <section id="ch-comic" class="section-dark">
-    <div class="container">
-      <div class="chapter-header">
+  <!-- ==================== PROJECT 04: 星海 MCN ==================== -->
+  <section class="chapter alt" id="p-mcn">
+    <div class="wrap">
+      <div class="chapter-banner">
         <div>
-          <div class="chapter-kicker">CHAPTER 03 · FIRST-30s HOOK &amp; NEWBIE PROGRESSION</div>
-          <h2 class="chapter-title">《棒槌修仙》破框动态漫管线 × 新手 19 步防卡死节奏</h2>
+          <div class="num">PROJECT 04 · 个人独立项目 · React / TS 可玩原型</div>
+          <h2>星海 MCN</h2>
+          <div class="genre">像素风老板桌面模拟经营 · 50 人双层经营架构、六维词条数值与 2.5D 像素动作管线</div>
         </div>
-        <p class="chapter-desc">
-          竖屏修仙游戏的前 30 秒决定买量转化留存，前 30 分钟决定首日次留。本项目用<strong>双层破框搞笑动态漫</strong>解决开局平淡，用<strong>防卡死完成口径</strong>守住主线流畅度。
-        </p>
+        <div class="chapter-kpis">
+          <div><b>50 人</b><span>一线团队 × 五大中台一岗两用</span></div>
+          <div><b>4.4 万行</b><span>React / TS 全栈可玩原型</span></div>
+          <div><b>30 × 44</b><span>30 角色 44 帧像素质检管线</span></div>
+        </div>
       </div>
 
-      <!-- Dynamic Comic Interactive Showcase -->
-      <div class="comic-viewer">
-        <div class="comic-toolbar">
-          <div id="comicTabs" class="sub-tabs">
-            <button class="sub-tab-btn active">开篇 3 幕搞笑破框漫</button>
-            <button class="sub-tab-btn">炉老觉醒 3 幕动态漫</button>
-            <button class="sub-tab-btn">实机战斗技能演出帧</button>
-          </div>
-          <span style="font-size:12.5px;color:var(--obs-muted);">点击画面可全屏放大审阅分镜文案与破框细节</span>
+      <div class="sub">
+        <div class="sub-head">
+          <div><h3>实机画面与 2.5D 像素管线</h3><div class="sub-note">老板桌面 OS、办公室基建与角色/设备像素规格（点击放大）</div></div>
         </div>
-
-        <div class="comic-stage" data-zoomable>
-          <img id="comicMainImg" src="assets/xx_funny_comic_3acts.webp" alt="棒槌修仙开篇破框动态漫" />
+        <div class="p-gallery">
+          <figure class="wide" data-zoom="assets/mcn_desktop_live.webp"><div class="g-ph"><img src="assets/mcn_desktop_live.webp" alt="" loading="lazy"></div><figcaption>复古老板桌面 OS 实机（微聊 × 直聘通 × 直播间）</figcaption></figure>
+          <figure data-zoom="assets/mcn_office_25d.webp"><div class="g-ph"><img src="assets/mcn_office_25d.webp" alt="" loading="lazy"></div><figcaption>2.5D 像素办公室与温控 / 电力基建</figcaption></figure>
+          <figure data-zoom="assets/mcn_pixel_live_states.webp"><div class="g-ph"><img src="assets/mcn_pixel_live_states.webp" alt="" loading="lazy"></div><figcaption>直播 10 态纯像素序列帧</figcaption></figure>
+          <figure data-zoom="assets/mcn_browser_sites.webp"><div class="g-ph"><img src="assets/mcn_browser_sites.webp" alt="" loading="lazy"></div><figcaption>仿真浏览器（11 行业站点）</figcaption></figure>
+          <figure data-zoom="assets/mcn_sprite_qc_lineup.webp"><div class="g-ph"><img src="assets/mcn_sprite_qc_lineup.webp" alt="" loading="lazy"></div><figcaption>30 角色像素体量自动化质检</figcaption></figure>
+          <figure class="wide" data-zoom="assets/mcn_equipment_lv1_7.webp"><div class="g-ph"><img src="assets/mcn_equipment_lv1_7.webp" alt="" loading="lazy"></div><figcaption>7 阶剪辑设备 1:1 像素体量</figcaption></figure>
+          <figure data-zoom="assets/mcn_anim_preview.webp"><div class="g-ph"><img src="assets/mcn_anim_preview.webp" alt="" loading="lazy"></div><figcaption>44 帧动作与四向工位预览器</figcaption></figure>
         </div>
-        <div id="comicCaption" style="margin-top:10px;font-size:13px;color:var(--gold-bright);text-align:center;"></div>
-        <div id="comicNotesStrip" class="comic-acts-strip"></div>
       </div>
 
-      <div class="dark-pillar-grid">
-        <div class="dark-pillar">
-          <h4>01 · 破框双层资产架构</h4>
-          <p>彻底摒弃“整张立绘裁进死板多边形框”的廉价感：底层分镜黑框仅裁切氛围底景，顶层透明前景角色、飞落拖鞋、闪电、飞剑与出窍魂魄全面冲出边框，形成强烈立体喜剧张力。</p>
+      <div class="sub">
+        <div class="sub-head">
+          <div><h3>策划、数值与规格文档</h3><div class="sub-note">完整设计原文，点击卡片阅读</div></div>
         </div>
-        <div class="dark-pillar">
-          <h4>02 · 错峰双段式 10 种动效</h4>
-          <p>分镜框入场与前景破框延迟错峰，定制 <code>slam_drop</code> 拍击、<code>thunder_shock</code> 触电反相、<code>meteor_crash</code> 陨石砸穿、<code>lunge_hug</code> 飞扑抱腿、<code>soul_float</code> 魂魄飘出等 10 套差异化曲线。</p>
-        </div>
-        <div class="dark-pillar">
-          <h4>03 · 气泡语义分层降负</h4>
-          <p>严格区分「角色说话连体尖尾」「吐槽内心递减圆泡」「纯白旁白说明方笺」，配合紧凑颜文字混排字体回退与连续 BGM 切片混流，让竖屏玩家 7.5 秒轻松读完一幕。</p>
-        </div>
+        <div class="doc-grid" id="mcnDocs"></div>
       </div>
     </div>
   </section>
 
-  <!-- 棒槌修仙 19-Step Onboarding Flow (Light Band) -->
-  <section class="section-ivory-alt">
-    <div class="container">
-      <div class="sub-heading" style="margin-top:0;">
-        <span class="sub-badge">ONBOARDING CADENCE · 棒槌修仙</span>
-        <span>前 19 步主线功能解锁节奏图谱与「防卡死口径 3 铁律」</span>
-      </div>
-
-      <div class="roadmap-4">
-        <div class="roadmap-phase">
-          <div class="phase-head">
-            <strong>Phase 1 · 初战成长</strong>
-            <span class="phase-num">STEP 1–4</span>
-          </div>
-          <div class="step-chip-list">
-            <div class="step-chip"><span class="sid">1090001</span><span class="stitle">穿戴入门法器</span><span class="snote">全队已穿≥1件，提前穿好也算</span></div>
-            <div class="step-chip"><span class="sid">1090002</span><span class="stitle">精炼装备</span><span class="snote">任一装备格精炼达 1 级</span></div>
-            <div class="step-chip"><span class="sid">1090003</span><span class="stitle">挑战挂机</span><span class="snote">按挑战次数计，无胜利硬门槛</span></div>
-            <div class="step-chip"><span class="sid">1090004</span><span class="stitle">上阵周诗瑶</span><span class="snote">角色 32002，历史曾上阵可计</span></div>
-          </div>
-        </div>
-
-        <div class="roadmap-phase">
-          <div class="phase-head">
-            <strong>Phase 2 · 坊市商业化</strong>
-            <span class="phase-num">STEP 5–8</span>
-          </div>
-          <div class="step-chip-list">
-            <div class="step-chip"><span class="sid">1090101</span><span class="stitle">前往太玄坊市</span><span class="snote">抵达指定点位触发叙事回报</span></div>
-            <div class="step-chip"><span class="sid">1090005</span><span class="stitle">挑战爬塔</span><span class="snote">挑战 1 次即完成，不卡战力胜负</span></div>
-            <div class="step-chip"><span class="sid">1090006</span><span class="stitle">首次寻仙</span><span class="snote">本步累计抽卡≥1次，建立抽卡爽点</span></div>
-            <div class="step-chip"><span class="sid">1090007</span><span class="stitle">首充介绍</span><span class="snote">纯免费展示结束即回报，绝不逼氪卡关</span></div>
-          </div>
-        </div>
-
-        <div class="roadmap-phase">
-          <div class="phase-head">
-            <strong>Phase 3 · 境界与经营</strong>
-            <span class="phase-num">STEP 9–14</span>
-          </div>
-          <div class="step-chip-list">
-            <div class="step-chip"><span class="sid">1010402 → 1090008</span><span class="stitle">升 29 级 → 突破筑基</span><span class="snote">首次大境界跃迁正反馈</span></div>
-            <div class="step-chip"><span class="sid">1010702</span><span class="stitle">播种灵植</span><span class="snote">开启须弥灵田生产链</span></div>
-            <div class="step-chip"><span class="sid">1090009</span><span class="stitle">升级灵田至 2 级</span><span class="snote">建筑类型 101 养成认知</span></div>
-            <div class="step-chip"><span class="sid">1090010 / 1090011</span><span class="stitle">首次炼丹 &amp; 首次炼器</span><span class="snote">“开始炼制”即触发完成，免干等读条</span></div>
-          </div>
-        </div>
-
-        <div class="roadmap-phase">
-          <div class="phase-head">
-            <strong>Phase 4 · 社交与闭环</strong>
-            <span class="phase-num">STEP 15–19</span>
-          </div>
-          <div class="step-chip-list">
-            <div class="step-chip"><span class="sid">1090102</span><span class="stitle">炼器接组队过渡剧情</span><span class="snote">独立剧情软化系统切换生硬感</span></div>
-            <div class="step-chip"><span class="sid">1090012</span><span class="stitle">开始组队修行</span><span class="snote">成功接取一环即算，随后退出亦不卡死</span></div>
-            <div class="step-chip"><span class="sid">1011004 / 1011005</span><span class="stitle">野生石斛 → 妖森简单</span><span class="snote">副本 10101 历史通关可计</span></div>
-            <div class="step-chip"><span class="sid">1011008</span><span class="stitle">复炼闭环（丹×3 器×3）</span><span class="snote">强化多线生产循环记忆</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="method-grid" style="margin-bottom:0;">
-        <div class="method-card">
-          <div class="method-step">防卡死铁律 01 · 历史状态回溯</div>
-          <h4>高自由度玩家“提前做了也算数”</h4>
-          <p>穿戴法器(<code>1090001</code>)、上阵周诗瑶(<code>1090004</code>)、通关妖森(<code>1011005</code>)均采用当前存量或历史可计口径，彻底杜绝“提前点快了反而完不成任务”的经典恶性 Bug。</p>
-        </div>
-        <div class="method-card">
-          <div class="method-step">防卡死铁律 02 · 体验优先于胜负</div>
-          <h4>用“参与动作”取代刚性数值考核</h4>
-          <p>挂机挑战(<code>1090003</code>)、爬塔(<code>1090005</code>)按挑战次数不要求胜利；首充(<code>1090007</code>)看展示即完成；炼丹/炼器(<code>1090010/11</code>)点“开始”即完成，消除等待焦虑。</p>
-        </div>
-        <div class="method-card">
-          <div class="method-step">防卡死铁律 03 · 社交弱耦合兜底</div>
-          <h4>绝不让不可控外部因素锁死主线</h4>
-          <p>组队修行(<code>1090012</code>)只要服务端成功接取类型 110 一环即达成，哪怕野队掉线或中途退出也照常推进，保障低活跃时段新号依然顺滑通关。</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== CHAPTER 04: COMMERCIAL PACKAGING ==================== -->
-  <section id="ch-packaging" class="section-light">
-    <div class="container">
-      <div class="chapter-header">
+  <!-- ==================== ABOUT ==================== -->
+  <section class="about-wrap" id="about">
+    <div class="wrap">
+      <div class="about">
         <div>
-          <div class="chapter-kicker">CHAPTER 04 · COMMERCIAL ART DIRECTION</div>
-          <h2 class="chapter-title">商业活动 UI 包装与低成本复用设计</h2>
-        </div>
-        <p class="chapter-desc">
-          《风之痕迹》周年庆百抽转盘包装：如何写出一份<strong>美术一眼看懂风格锚点、程序零重构即可换皮上线</strong>的商业化视觉需求文档。
-        </p>
-      </div>
-
-      <div class="art-hero-frame" data-zoomable data-caption="《风之痕迹》周年庆转盘 UI 效果参考（4 联屏：开场星殿阶梯 / 待机星盘 / 角色动态气泡 / 100 抽星芒爆发）">
-        <img src="assets/fz_anniversary_wheel_4screens.webp" alt="周年庆转盘UI效果参考 4联屏" />
-      </div>
-
-      <!-- 5 Precise Hex Color Swatches -->
-      <div class="swatch-row">
-        <div class="swatch-card">
-          <div class="swatch-chip" style="background:#0E1B3D;"></div>
-          <div><strong>星穹深蓝</strong><span>#0E1B3D · 扇区底色</span></div>
-        </div>
-        <div class="swatch-card">
-          <div class="swatch-chip" style="background:#2B1E5C;"></div>
-          <div><strong>星夜紫蓝</strong><span>#2B1E5C · 横幅丝绒</span></div>
-        </div>
-        <div class="swatch-card">
-          <div class="swatch-chip" style="background:#F5D076;"></div>
-          <div><strong>璀璨鎏金</strong><span>#F5D076 · 星盘金属</span></div>
-        </div>
-        <div class="swatch-card">
-          <div class="swatch-chip" style="background:#FFF8E6;"></div>
-          <div><strong>暖白圣光</strong><span>#FFF8E6 · 星芒高光</span></div>
-        </div>
-        <div class="swatch-card">
-          <div class="swatch-chip" style="background:#3BA4FF;"></div>
-          <div><strong>星蓝宝石</strong><span>#3BA4FF · 宝石点缀</span></div>
-        </div>
-      </div>
-
-      <div class="two-col-eq" style="margin-top:0;">
-        <div class="diagram-card">
-          <h4>视觉主题重塑：中式新年铜狮 → 星穹圣殿·鎏金庆典</h4>
-          <table class="data-table" style="margin-top:10px;">
-            <thead>
-              <tr><th>界面模块</th><th>原版新年基准</th><th>周年庆新版包装</th></tr>
-            </thead>
-            <tbody>
-              <tr><td><strong>顶部横幅</strong></td><td>红绸祥云 + 新春超级福利</td><td>深蓝丝绒鎏金缎带 + 皇冠星光「周年庆典福利！」</td></tr>
-              <tr><td><strong>转盘主体</strong></td><td>铜金祥云框 + 狮首 + 中国结</td><td>鎏金天文星盘 + 宝石王冠指针 + 蓝金星轨扇区 + 大理石基座</td></tr>
-              <tr><td><strong>三位 Q 版角色</strong></td><td>贺岁服饰 +「新春快乐」手牌</td><td>保留原发型/精灵耳/站位，统一换装周年蓝金礼服 +「周年快乐」</td></tr>
-              <tr><td><strong>100 抽爆发光效</strong></td><td>暖红金放射光</td><td>白金星芒放射光效 + 蓝金描边「100次 免费祈愿！」</td></tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div class="diagram-card">
-          <h4>工程同理心：拆层复用与零风险换皮约束</h4>
-          <div style="display:flex;flex-direction:column;gap:12px;margin-top:12px;">
-            <div class="opt-card recommended">
-              <h5 style="color:var(--jade);">1. 图集切分与锚点 1:1 沿用</h5>
-              <p>明确约定转盘外框、旋转盘面、中心星冠、基座礼盒、三位 Q 版小人及活动横幅严格沿用旧版新年转盘图集切分与锚点坐标，程序无需重写旋转角度与热区逻辑。</p>
-            </div>
-            <div class="opt-card">
-              <h5>2. 透明底与动态文本边界声明</h5>
-              <p>显式标注后方圣殿阶梯背景若工程为透明底叠加则以配置为准；角色对白气泡保持象牙白镶金边并预留程序动态文本排版安全区；档位 50/20/30/100/10 严格服从策划表。</p>
-            </div>
-            <div class="opt-card">
-              <h5>3. 四态全链路覆盖（防漏切图）</h5>
-              <p>单张 4 联屏一次性对齐「开场入场 → 待机转盘 → 角色气泡引导 → 百抽中奖高潮」四个视觉状态，大幅压缩美术与前端返工沟通轮次。</p>
-            </div>
+          <div class="eyebrow">About</div>
+          <h2>动画本科出身的<br />剧情 / 文案策划</h2>
+          <p>擅长人设与台本、Unity 剧情演出落地、配音导演与多语种统筹，也习惯把 AI 与脚本校验接进日常生产管线。</p>
+          <div class="contact">
+            <a href="mailto:18596673008@163.com">18596673008@163.com</a>
+            <a class="ghost" href="#p-fz">回到项目 01</a>
           </div>
         </div>
+        <ul class="timeline">
+          <li><time>2026.05 — 今</time><div><b>六分鱼网络科技 · 游戏剧情策划</b><span>在研国风 MMO 手游（剧情演出与配置负责人）· 《风之痕迹》国服 / 海外</span></div></li>
+          <li><time>2025.06 — 2026.02</time><div><b>杭州掌派科技 · 游戏剧情策划</b><span>《盲盒派对》《魂器学院》世界观、主线与活动剧情、中日配音</span></div></li>
+          <li><time>2022.09 — 2026.06</time><div><b>北海艺术设计学院 · 动画本科</b><span>人物设计、视听语言与分镜</span></div></li>
+          <li><time>个人项目</time><div><b>万世仙谱 · 星海 MCN</b><span>独立策划与开发，已出包 / 可玩原型</span></div></li>
+        </ul>
       </div>
+      <footer>
+        <span>© 2026 陈岳钧 · 所有内容均按项目独立归档，在研项目已脱敏处理</span>
+        <a href="#top">回到顶部 ↑</a>
+      </footer>
     </div>
   </section>
 
-  <!-- ==================== CHAPTER 05: SOLO INDIE PROJECTS ==================== -->
-  <section id="ch-indie" class="section-ivory-alt">
-    <div class="container">
-      <div class="chapter-header">
-        <div>
-          <div class="chapter-kicker">CHAPTER 05 · SOLO FULL-CYCLE DESIGN &amp; SIMULATION</div>
-          <h2 class="chapter-title">个人独立项目：从 0 到 1 系统架构、数值重做与跑数验证</h2>
-        </div>
-        <p class="chapter-desc">
-          除商业项目专项攻坚外，个人独立主导并交付两款跨品类原型/成品，完整打通「核心玩法定义 → 数据驱动架构 → 长线数值建模 → 自动化测试与平衡跑数」。
-        </p>
+  <!-- ==================== READER ==================== -->
+  <div class="reader" id="reader" aria-hidden="true">
+    <div class="reader-mask" data-close></div>
+    <div class="reader-sheet" role="dialog" aria-modal="true">
+      <div class="reader-bar">
+        <button class="icon-btn" id="readerPrev" title="上一篇"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button class="icon-btn" id="readerNext" title="下一篇"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button>
+        <div class="crumb" id="readerCrumb"></div>
+        <button class="icon-btn" data-close title="关闭 (Esc)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
       </div>
-
-      <!-- ===== INDIE 1: 万世仙谱 ===== -->
-      <div class="indie-card">
-        <div class="indie-header">
-          <div>
-            <span class="pill pill-indie">个人独立成品 · 已出包 APK / TapTap H5 / 软著材料</span>
-            <h3>《万世仙谱：纪元传承》</h3>
-            <p class="indie-sub">多世界观驱动 × 内堂族谱文字事件 + 外疆沙盒地块经营 × 跨代血脉传承模拟游戏。完整实现配置表强校验导出、水墨视觉事件库与千年尺度长线经济重做。</p>
-          </div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <span class="mini-tag">800–1000 年局程</span>
-            <span class="mini-tag">25–30 代血脉传承</span>
-            <span class="mini-tag">6 通道事件引擎</span>
-          </div>
-        </div>
-
-        <!-- Real Ink-Wash Art Gallery Strip -->
-        <div class="art-strip-5">
-          <div class="art-thumb" data-zoomable data-caption="《万世仙谱》水墨事件原画 · 举族飞升">
-            <img src="assets/fam_ev_ascension.webp" alt="飞升原画" />
-            <span>举族飞升</span>
-          </div>
-          <div class="art-thumb" data-zoomable data-caption="《万世仙谱》水墨事件原画 · 金榜殿试（文道奇才线）">
-            <img src="assets/fam_ev_imperial.webp" alt="殿试原画" />
-            <span>文道奇才</span>
-          </div>
-          <div class="art-thumb" data-zoomable data-caption="《万世仙谱》水墨事件原画 · 先天仙体觉醒（38 种特殊体质）">
-            <img src="assets/fam_ev_physique.webp" alt="体质觉醒原画" />
-            <span>先天体质</span>
-          </div>
-          <div class="art-thumb" data-zoomable data-caption="《万世仙谱》水墨事件原画 · 绿瓶秘宝奇遇">
-            <img src="assets/fam_ev_vial.webp" alt="秘宝奇遇原画" />
-            <span>机缘秘宝</span>
-          </div>
-          <div class="art-thumb" data-zoomable data-caption="《万世仙谱》沙盒外疆修仙大舆图">
-            <img src="assets/fam_terrain_realm.webp" alt="大舆图" />
-            <span>外疆舆图</span>
-          </div>
-        </div>
-
-        <!-- 3-Tab System Deep Dive -->
-        <div id="familyTabs" class="light-tabs">
-          <button class="light-tab-btn active" data-panel="fam-numeric">千年数值重做（12 痛点诊断 → 10 阶曲线）</button>
-          <button class="light-tab-btn" data-panel="fam-events">6 通道事件引擎与 4 道防刷屏护栏</button>
-          <button class="light-tab-btn" data-panel="fam-arch">多世界观数据驱动架构（1 引擎 × 4 剧本）</button>
-        </div>
-
-        <!-- Panel 1: Numerical Rework -->
-        <div id="fam-numeric" class="family-panel">
-          <div class="two-col-eq" style="margin-top:0;align-items:start;">
-            <div>
-              <h4 style="margin:0 0 8px;font-family:var(--font-serif);font-size:18px;">基于真实玩家存档的 12 项经济崩坏诊断与 15 项结构重做</h4>
-              <p style="margin:0 0 14px;font-size:13.5px;color:var(--ink-500);">
-                旧版实测 85 年即净攒 15.4 万铜钱、第 1 年连跨 3 阶、买地仅 2.3 年回本、且无降阶机制。重做以「<strong>一局 800~1000 年 / 25~30 代</strong>」为锚，重构产出、消耗与风险回收三大支柱：
-              </p>
-              <table class="data-table">
-                <thead><tr><th>结构改造</th><th>原问题</th><th>重做硬规则</th></tr></thead>
-                <tbody>
-                  <tr><td><strong>S1/S2 升降阶</strong></td><td>1 年连跳数阶、永不跌落</td><td>增 <code>minStayYears</code> 硬停留门槛，每次限升 1 阶；连续 5 年低于门槛 40% 触发<strong>降阶</strong></td></tr>
-                  <tr><td><strong>S3/S4 财富回收</strong></td><td>滚雪球无限通胀</td><td>传位<strong>分家析产</strong>（非继承人各带走 8%，上限 40%）；余粮 6% 腐损 + 巨额铜钱 3% 人情应酬漏损</td></tr>
-                  <tr><td><strong>产业回本重标</strong></td><td>商铺 2.3 年 / 灵矿 2.7 年回本</td><td>凡产回本拉长至 <strong>12–17 年</strong>，灵石矿回本 <strong>20–27 年</strong>，严禁单买薄田凑高阶门槛</td></tr>
-                  <tr><td><strong>S7/S10 基准与风险</strong></td><td>事件奖励脱钩、冲关零死亡</td><td>事件奖励绑定当阶基准收入 <code>I(t)</code> 倍率；筑基→渡劫大圆满增 <strong>3%–20% 冲关身死与折寿</strong></td></tr>
-                </tbody>
-              </table>
-            </div>
-
-            <!-- Custom SVG Progression Chart -->
-            <div style="background:var(--bg-ivory);border:1px solid var(--line-light);border-radius:var(--r-md);padding:18px;">
-              <div style="font-weight:700;font-size:14px;margin-bottom:4px;">门第 10 阶千年演化时间线 &amp; 步长跃迁模型</div>
-              <div style="font-size:12px;color:var(--ink-500);margin-bottom:12px;">以“最短停留年数 + 凡间/灵石双轨隔离”严格控速，五灵根止步练气，金丹以上必靠多代世家底蕴</div>
-              <div class="svg-box">
-                <svg viewBox="0 0 500 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="万世仙谱门第千年时间线曲线图">
-                  <!-- Grid lines -->
-                  <line x1="48" y1="225" x2="475" y2="225" stroke="#B8B0A3" stroke-width="1.2"/>
-                  <line x1="48" y1="225" x2="48" y2="24" stroke="#B8B0A3" stroke-width="1.2"/>
-                  <line x1="48" y1="175" x2="475" y2="175" stroke="#E2DCD0" stroke-dasharray="3 3"/>
-                  <line x1="48" y1="125" x2="475" y2="125" stroke="#E2DCD0" stroke-dasharray="3 3"/>
-                  <line x1="48" y1="75" x2="475" y2="75" stroke="#E2DCD0" stroke-dasharray="3 3"/>
-
-                  <!-- Era Shading -->
-                  <rect x="49" y="26" width="102" height="198" fill="rgba(184,134,45,0.07)"/>
-                  <rect x="151" y="26" width="145" height="198" fill="rgba(31,122,102,0.07)"/>
-                  <rect x="296" y="26" width="179" height="198" fill="rgba(58,86,153,0.08)"/>
-
-                  <text x="100" y="42" text-anchor="middle" font-size="10.5" font-weight="700" fill="#9A6E1E">凡尘奠基 (1年/步)</text>
-                  <text x="223" y="42" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1F7A66">仙缘崛起 (2–5年/步)</text>
-                  <text x="385" y="42" text-anchor="middle" font-size="10.5" font-weight="700" fill="#3A5699">不朽荒古 (10–20年/步)</text>
-
-                  <!-- Curve: Year (0..900 -> x 48..460) vs Stage (1..10 -> y 218..48) -->
-                  <polyline fill="none" stroke="#B8862D" stroke-width="3" stroke-linejoin="round"
-                    points="48,216 56,200 66,184 80,168 98,150 122,132 149,112 200,90 305,68 460,46"/>
-
-                  <!-- Stage Dots -->
-                  <circle cx="48" cy="216" r="4" fill="#171614"/>
-                  <circle cx="66" cy="184" r="4" fill="#B8862D"/>
-                  <circle cx="98" cy="150" r="4" fill="#B8862D"/>
-                  <circle cx="122" cy="132" r="4.5" fill="#B8862D"/>
-                  <circle cx="149" cy="112" r="5" fill="#1F7A66"/>
-                  <circle cx="200" cy="90" r="5" fill="#1F7A66"/>
-                  <circle cx="305" cy="68" r="5.5" fill="#3A5699"/>
-                  <circle cx="460" cy="46" r="6" fill="#C43D2B"/>
-
-                  <!-- Annotations -->
-                  <text x="58" y="218" font-size="9.5" fill="#57534E">101 佃户(0年)</text>
-                  <text x="130" y="146" font-size="9.5" fill="#57534E">106 钟鸣鼎食(~161年)</text>
-                  <text x="158" y="122" font-size="9.5" font-weight="700" fill="#1F7A66">201 仙缘萌芽(220年)</text>
-                  <text x="208" y="102" font-size="9.5" font-weight="700" fill="#1F7A66">202 修真仙族(330年·筑基)</text>
-                  <text x="315" y="88" font-size="9.5" font-weight="700" fill="#3A5699">301 不朽长生(560年·金丹)</text>
-                  <text x="466" y="66" text-anchor="end" font-size="10" font-weight="700" fill="#C43D2B">302 荒古世家(~900年·元婴)</text>
-
-                  <!-- X Axis ticks -->
-                  <text x="48" y="244" text-anchor="middle" font-size="10" fill="#666059">0年</text>
-                  <text x="140" y="244" text-anchor="middle" font-size="10" fill="#666059">200年</text>
-                  <text x="232" y="244" text-anchor="middle" font-size="10" fill="#666059">400年</text>
-                  <text x="324" y="244" text-anchor="middle" font-size="10" fill="#666059">600年</text>
-                  <text x="416" y="244" text-anchor="middle" font-size="10" fill="#666059">800年</text>
-                  <text x="466" y="244" text-anchor="middle" font-size="10" fill="#666059">900年+</text>
-
-                  <text x="260" y="268" text-anchor="middle" font-size="10.5" fill="#666059">家族传承累计年份（铜钱/灵石双轨硬隔离 · 预期实际到达曲线）</text>
-                </svg>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Panel 2: 6-Channel Event Engine -->
-        <div id="fam-events" class="family-panel hidden">
-          <div class="two-col-eq" style="margin-top:0;">
-            <div>
-              <h4 style="margin:0 0 10px;font-family:var(--font-serif);font-size:18px;">统一弹窗优先级队列（彻底杜绝多系统撞窗轰炸）</h4>
-              <div class="queue-stack">
-                <div class="queue-row top"><span class="queue-prio">最高中断</span><strong>家主离世传位</strong><span>选完继承人后自动续弹同年待弹队列，不丢事件、不重算年份</span></div>
-                <div class="queue-row"><span class="queue-prio">PRIO 100</span><strong>先天体质发现</strong><span>38 种体质出生异象揭示，抉择「倾力厚养 / 低调藏锋」写入永久分支</span></div>
-                <div class="queue-row"><span class="queue-prio">PRIO 80</span><strong>外出寻灵奇遇</strong><span>发现矿脉七折开采 / 散石奇遇，附家计简报</span></div>
-                <div class="queue-row"><span class="queue-prio">PRIO 60</span><strong>天下大事快报</strong><span>多步推进按 世界&gt;大陆&gt;国家&gt;州 合并为至多 2 张防刷屏</span></div>
-                <div class="queue-row"><span class="queue-prio">PRIO 40</span><strong>核心抉择事件</strong><span>每轮至多 1 个水墨配图弹窗；普通族人年记与天时波动静默后台结算</span></div>
-              </div>
-            </div>
-            <div>
-              <h4 style="margin:0 0 10px;font-family:var(--font-serif);font-size:18px;">三层抉择抽取 &amp; 4 道防疲劳护栏</h4>
-              <div class="spec-col" style="margin-bottom:12px;">
-                <h5>抽取优先级：CHAIN &gt; ACTION &gt; AUTO</h5>
-                <ul>
-                  <li><strong>CHAIN 预约链：</strong>前置选项 <code>followUpEventId / failEventId</code> 到期直出（科举遇国丧自动顺延 1 年；地域仙缘后续幕不锁地理，迁居不断链）。</li>
-                  <li><strong>4 道防重复护栏：</strong>① <code>maxTimes/cooldown</code> 绝版与冷却；② 近期 8 条 <code>recentIds</code> 去重；③ 相邻年呼吸阀（间隔≤1年仅放行高优转折）；④ 同类 <code>category</code> 连续抽取权重自动 <code>×0.45</code>。</li>
-                  <li><strong>四大奇才自动标签：</strong>实时按属性/功名/兵权/灵根自动判定 <code>GOV / MERCHANT / MARTIAL / IMMORTAL</code> 驱动专属成长弧光。</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Panel 3: Multi-Scenario Data-Driven Architecture -->
-        <div id="fam-arch" class="family-panel hidden">
-          <p style="margin:0 0 14px;font-size:14px;color:var(--ink-500);">采用「<strong>统一底层引擎 + 世界观映射表 + 专属机制插件</strong>」架构，在不重写核心代码的前提下让同一套家族模拟引擎承载 4 种题材剧本：</p>
-          <table class="data-table">
-            <thead>
-              <tr><th>底层通用概念</th><th>剧本 A · 古代世家</th><th>剧本 B · 武侠门阀</th><th>剧本 C · 修仙家族（主落）</th><th>剧本 D · 奇幻领主</th></tr>
-            </thead>
-            <tbody>
-              <tr><td><strong>个人品阶</strong></td><td>白身 → 秀才 → 进士 → 首辅</td><td>三流 → 先天 → 宗师 → 武圣</td><td>凡胎 → 练气 → 筑基 → 金丹 → 渡劫</td><td>侍从 → 骑士 → 伯爵 → 半神君王</td></tr>
-              <tr><td><strong>天资血脉</strong></td><td>文曲 / 将星 / 名门家风</td><td>根骨 / 悟性 / 特殊经脉</td><td>五行灵根 / 天灵根 / 38 种仙体</td><td>魔力亲和 / 龙血 / 精灵血统</td></tr>
-              <tr><td><strong>高阶战略资源</strong></td><td>朝廷声望 / 官脉人情</td><td>江湖威望 / 侠义值</td><td>家族气运 / 功德 / 灵石</td><td>领主威权 / 信仰值</td></tr>
-              <tr><td><strong>终极胜利目标</strong></td><td>权倾朝野 / 改朝登基</td><td>一统江湖 / 万派朝宗</td><td>举族飞升 / 不朽仙族</td><td>建立帝国 / 屠龙封神</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <!-- ===== INDIE 2: 星海 MCN ===== -->
-      <div id="mcn-section" class="mcn-card">
-        <div class="indie-header" style="margin-bottom:22px;">
-          <div>
-            <span class="sub-badge">个人独立全栈可玩原型 · REACT 19 + TS 4.4 万行 · 100% 纯像素视觉体系</span>
-            <h3 style="color:#FFFFFF;margin:8px 0 6px;">《星海 MCN》50 人模拟经营系统架构、六维经济模型与 2.5D 像素管线</h3>
-            <p class="indie-sub" style="color:var(--obs-muted);">融合《主播女孩重度依赖》复古老板桌面 OS 交互与《游戏发展国》长线养成循环：从“偷偷抵押房本借 30 万创业”切入，构建一线团队 × 五大后台「一岗两用」、统一六维能力与词条化学反应、温控/电力跳闸基建，以及 30 角色工业化像素动画质检闭环。</p>
-          </div>
-        </div>
-
-        <!-- Interactive Live Build & Pixel Art Pipeline Viewer -->
-        <div class="mcn-viewer-grid">
-          <div class="mcn-stage" data-zoomable>
-            <img id="mcnMainImg" src="assets/mcn_desktop_live.webp" alt="星海 MCN 老板桌面 OS 实机画面" />
-            <div class="mcn-stage-cap">
-              <span id="mcnCapText">《星海 MCN》Win98 复古像素桌面 OS · 微聊催贷、直聘通签人、实时演播间三窗联动</span>
-              <span style="color:var(--gold-bright);white-space:nowrap;">点击放大 ↗</span>
-            </div>
-          </div>
-          <div id="mcnSwitcher" class="mcn-switcher"></div>
-        </div>
-
-        <!-- 50-Person Dual-Tier Architecture SVG + Core Mechanics Table -->
-        <div class="two-col-eq" style="margin-top:0;">
-          <div style="background:rgba(255,255,255,0.035);border:1px solid var(--obs-line);border-radius:var(--r-lg);padding:20px;">
-            <h4 style="margin:0 0 6px;font-family:var(--font-serif);font-size:18px;color:var(--gold-bright);">「一线固定队 × 五大中台」50 人双层经营引擎</h4>
-            <p style="margin:0 0 14px;font-size:13px;color:var(--obs-muted);">以<strong>【一岗两用】</strong>消除后期废卡，用<strong>同岗递减（100/80/60/40%）</strong>与<strong>审美疲劳衰减</strong>倒逼研发与配队博弈。</p>
-
-            <div class="svg-box">
-              <svg viewBox="0 0 572 276" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="星海 MCN 50 人双层架构与六维判定闭环图">
-                <defs>
-                  <marker id="am-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#E5BE67"/>
-                  </marker>
-                  <marker id="am-mint" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#6CE0B5"/>
-                  </marker>
-                  <marker id="am-pink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-                    <path d="M 0 1 L 10 5 L 0 9 z" fill="#FF7B9C"/>
-                  </marker>
-                </defs>
-
-                <!-- Top Row: Unified 6-Stat Input -> Frontline Teams -> Dual Revenue Loops -->
-                <rect x="8" y="12" width="168" height="76" rx="10" fill="#1C2536" stroke="#6CE0B5" stroke-width="1.5"/>
-                <text x="92" y="33" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6CE0B5">统一个人六维 (10–200)</text>
-                <text x="92" y="50" text-anchor="middle" font-size="9.4" fill="#DDD7CB">表现 · 创意 · 制作 · 运营 · 商业 · 风控</text>
-                <text x="92" y="66" text-anchor="middle" font-size="9.2" fill="#E5BE67">× 岗位权重 × 同岗递减 × 词条层</text>
-                <text x="92" y="81" text-anchor="middle" font-size="8.8" fill="#A9A39A">隐藏4项：潜力 / 抗压 / 忠诚 / 塌房雷</text>
-
-                <path d="M 176 50 L 204 50" stroke="#E5BE67" stroke-width="1.8" marker-end="url(#am-gold)"/>
-
-                <rect x="206" y="12" width="164" height="76" rx="10" fill="#2A2018" stroke="#E5BE67" stroke-width="1.5"/>
-                <text x="288" y="33" text-anchor="middle" font-size="11.5" font-weight="700" fill="#E5BE67">一线固定团队（自由编组）</text>
-                <text x="288" y="50" text-anchor="middle" font-size="9.6" fill="#EAE4D9">外包商单：四档阶梯结算</text>
-                <text x="288" y="66" text-anchor="middle" font-size="9.2" fill="#FF846B">D档赔违约金 → S档 180% 奖金</text>
-                <text x="288" y="81" text-anchor="middle" font-size="8.8" fill="#6CE0B5">接商单自动暂挂，完工无缝复播</text>
-
-                <path d="M 370 50 L 398 50" stroke="#FF7B9C" stroke-width="1.8" marker-end="url(#am-pink)"/>
-
-                <rect x="400" y="12" width="164" height="76" rx="10" fill="#2D1B2A" stroke="#FF7B9C" stroke-width="1.5"/>
-                <text x="482" y="33" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FF9BB5">三大自营 × 40分评定</text>
-                <text x="482" y="50" text-anchor="middle" font-size="9.4" fill="#EAE4D9">短视频吸粉 / 带货印钞 / 娱乐播</text>
-                <text x="482" y="66" text-anchor="middle" font-size="9.2" fill="#E5BE67">C(0.5x) → SSS 全网热搜 (5.0x)</text>
-                <text x="482" y="81" text-anchor="middle" font-size="8.8" fill="#6CE0B5">叠加人设匹配 × 疲劳 × 千川投流</text>
-
-                <!-- Bidirectional Bridge between Frontline & Back-Office -->
-                <path d="M 468 88 L 468 134" stroke="#FF7B9C" stroke-width="1.6" stroke-dasharray="4 2" marker-end="url(#am-pink)"/>
-                <rect x="380" y="101" width="176" height="20" rx="6" fill="#12151D" stroke="rgba(255,123,156,0.45)"/>
-                <text x="468" y="115" text-anchor="middle" font-size="9.4" fill="#FF9BB5">沉淀神级名场面 → 切片长尾印钞</text>
-
-                <path d="M 196 136 L 196 91" stroke="#6CE0B5" stroke-width="1.6" stroke-dasharray="4 2" marker-end="url(#am-mint)"/>
-                <rect x="70" y="101" width="252" height="20" rx="6" fill="#12151D" stroke="rgba(108,224,181,0.45)"/>
-                <text x="196" y="115" text-anchor="middle" font-size="9.4" fill="#6CE0B5">研发升星 / 爆品解锁 / 刷新审美疲劳 &amp; 简历鉴雷</text>
-
-                <!-- Bottom Row: 5 Back-Office Departments -->
-                <rect x="8" y="138" width="556" height="74" rx="10" fill="#171B26" stroke="#475569" stroke-width="1.3"/>
-                <text x="286" y="156" text-anchor="middle" font-size="10.5" font-weight="700" fill="#CBD5E1">后台五大职能部门（一岗两用：前期一线凑六维 → 后期抽调中台杠杆放大）</text>
-
-                <rect x="18" y="166" width="100" height="36" rx="6" fill="#1E293B" stroke="#6CE0B5" stroke-width="1"/>
-                <text x="68" y="181" text-anchor="middle" font-size="10" font-weight="700" fill="#6CE0B5">视频研发部</text>
-                <text x="68" y="195" text-anchor="middle" font-size="8.7" fill="#CBD5E1">编导 · 新题材</text>
-
-                <rect x="127" y="166" width="100" height="36" rx="6" fill="#1E293B" stroke="#6CE0B5" stroke-width="1"/>
-                <text x="177" y="181" text-anchor="middle" font-size="10" font-weight="700" fill="#6CE0B5">直播研发部</text>
-                <text x="177" y="195" text-anchor="middle" font-size="8.7" fill="#CBD5E1">导播 · 新玩法</text>
-
-                <rect x="236" y="166" width="100" height="36" rx="6" fill="#1E293B" stroke="#E5BE67" stroke-width="1"/>
-                <text x="286" y="181" text-anchor="middle" font-size="10" font-weight="700" fill="#E5BE67">选品部</text>
-                <text x="286" y="195" text-anchor="middle" font-size="8.7" fill="#CBD5E1">爆品佣金/品控</text>
-
-                <rect x="345" y="166" width="100" height="36" rx="6" fill="#1E293B" stroke="#FF7B9C" stroke-width="1"/>
-                <text x="395" y="181" text-anchor="middle" font-size="10" font-weight="700" fill="#FF9BB5">切片部</text>
-                <text x="395" y="195" text-anchor="middle" font-size="8.7" fill="#CBD5E1">剪辑 · 4周长尾</text>
-
-                <rect x="454" y="166" width="100" height="36" rx="6" fill="#1E293B" stroke="#A78BFA" stroke-width="1"/>
-                <text x="504" y="181" text-anchor="middle" font-size="10" font-weight="700" fill="#C4B5FD">商务公关部</text>
-                <text x="504" y="195" text-anchor="middle" font-size="8.7" fill="#CBD5E1">鉴雷/谈价/压塌房</text>
-
-                <!-- Footer Bar: HR & Infra Loop -->
-                <rect x="8" y="222" width="556" height="44" rx="8" fill="#1E1A2D" stroke="#9B6BF2" stroke-width="1.2"/>
-                <text x="286" y="240" text-anchor="middle" font-size="10.4" font-weight="700" fill="#C4A6FF">职场博弈 × 硬核基建反馈层</text>
-                <text x="286" y="257" text-anchor="middle" font-size="9.4" fill="#D5CFC4">3轮耐心签约 / 违约金套现流 / 矩阵大带小孵化 · 分室温控 + 电力跳闸事故 + 高管自动化托管</text>
-              </svg>
-            </div>
-          </div>
-
-          <div style="background:rgba(255,255,255,0.035);border:1px solid var(--obs-line);border-radius:var(--r-lg);padding:20px;">
-            <h4 style="margin:0 0 10px;font-family:var(--font-serif);font-size:18px;color:var(--gold-bright);">核心系统机制、经济闭环与 2.5D 像素管线拆解</h4>
-            <table class="data-table">
-              <thead><tr><th>设计模块</th><th>核心体验机制 &amp; 工业化落地规格</th></tr></thead>
-              <tbody>
-                <tr>
-                  <td><strong>六维与词条联动</strong></td>
-                  <td>11 基础岗 + 3 高阶转职全员复用「六维显性 + 四项隐藏」数据结构；正面/双刃剑/暗雷词条支持组合反转（如<code>毒舌吐槽役 + 金牌救场王</code>化口误为 +15% 名场面），并随经营历程洗白或黑化。</td>
-                </tr>
-                <tr>
-                  <td><strong>三阶段经济闭环</strong></td>
-                  <td>完成 4 人草台期（固定成本 2.9 万/月，净流 +1.3~3.1 万）→ 15 人工作室（22 万/月，切片+选品起飞）→ 50 人独栋园区月度收支验算；结合人设匹配（1.25x/0.75x）、审美疲劳（1.0→0.55x）与千川投流博弈。</td>
-                </tr>
-                <tr>
-                  <td><strong>桌面 OS × 基建</strong></td>
-                  <td>11 款自由拖拽窗口（微聊老妈 30 万房贷主线 + 员工群/朋友圈预警 + 11 仿真行业网站）；实装四季昼夜窗景、分室温控（20–26℃）、用电过载跳闸中断直播、物业巡查罚款与茶水餐饮回血。</td>
-                </tr>
-                <tr>
-                  <td><strong>2.5D 像素管线</strong></td>
-                  <td>制定 <code>416×1144</code>（4×11 = 44 帧）纯像素规格书：以林小夏灰色剪影作换装硬上限、头部质心锁 <code>x=26</code> 防抖、44 色全局调色板防闪；<code>check_sprite_size.py</code> 自动化卡死体量，三明治拆层让角色真坐进四向桌椅。</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <!-- Quantified Engineering Validation Strip -->
-        <div class="verify-bar">
-          <div class="verify-tile">
-            <strong>44,742 行</strong>
-            <span>React 19 + TypeScript 41 模块全栈可玩原型（11 桌面应用 + 11 仿真网站 + 12 老板技能）</span>
-          </div>
-          <div class="verify-tile">
-            <strong>30 角色 × 44 帧</strong>
-            <span>全员通过 check_sprite_size.py 林小夏红线校验（站高 36px / 宽 ≤25px / 面积 85–110%）</span>
-          </div>
-          <div class="verify-tile">
-            <strong>11 岗 + 3 转职</strong>
-            <span>50 人双层架构策划案 v0.4 + 经济数值白皮书 v0.2（含六维权重矩阵与三阶段 P&amp;L 验算）</span>
-          </div>
-          <div class="verify-tile">
-            <strong>5 阶办公扩建</strong>
-            <span>小单间(10人) → 居民楼 → 文创 Loft → CBD 写字楼 → 独栋别墅(50人) + 四季昼夜温控</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== FOOTER ==================== -->
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <p class="footer-quote">“用叙事立住情感锚点，用减法打磨前 30 分钟体验，用架构与数据守住系统下限。”</p>
-        <p class="footer-note">
-          本作品集全部案例、配置结构、程序需求单与美术素材均取材自真实参与/独立开发项目。页面支持完全离线浏览（直接双击打开）与浏览器一键打印导出为横向 A4 PDF。
-        </p>
-      </div>
-      <div class="footer-actions">
-        <button class="btn-primary" onclick="window.print()">打印 / 导出 PDF 版本</button>
-        <a href="#hero" class="btn-ghost">返回顶部 ↑</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- ==================== FULLSCREEN LIGHTBOX ==================== -->
-  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="图片放大预览">
-    <button id="lightboxClose" class="lightbox-close" aria-label="关闭预览">×</button>
-    <div class="lightbox-inner">
-      <img id="lightboxImg" src="" alt="" />
-      <div id="lightboxCaption" class="lightbox-caption"></div>
+      <div class="reader-body" id="readerBody"></div>
     </div>
   </div>
 
+  <div class="lightbox" id="lightbox"><img alt="" /></div>
+  <audio id="player" preload="none"></audio>
+
+  <script src="data/ssr-docs.js"></script>
+  <script src="data/docs-index.js"></script>
+  <script src="data/voice-data.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

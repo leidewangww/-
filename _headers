@@ -1,0 +1,14 @@
+/*
+  X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Permissions-Policy: interest-cohort=()
+
+/assets/*
+  Cache-Control: public, max-age=604800
+  X-Robots-Tag: noindex, nofollow, noarchive, noimageindex
+
+/data/*
+  Cache-Control: public, max-age=3600
+  X-Robots-Tag: noindex, nofollow, noarchive

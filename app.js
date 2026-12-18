@@ -6,9 +6,8 @@
 (() => {
   "use strict";
 
-  const SSR = window.SSR_DOCS || [];
-  const DOCS = window.DOC_INDEX || [];
-  const VOICES = window.VOICE_SETS || [];
+  let SSR = [], DOCS = [], VOICES = [];
+  let ssrById = {}, docById = {}, voiceById = {}, voiceBySsr = {};
 
   const PROJ = { fz: "风之痕迹", xx: "在研国风 MMO", fam: "万世仙谱", mcn: "我推的主播·像素工坊" };
   const EL = {
@@ -52,10 +51,6 @@
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const nl = (s) => esc(s).replace(/\n/g, "<br>");
-  const ssrById = Object.fromEntries(SSR.map((s) => [s.id, s]));
-  const docById = Object.fromEntries(DOCS.map((d) => [d.id, d]));
-  const voiceById = Object.fromEntries(VOICES.map((v) => [v.id, v]));
-  const voiceBySsr = Object.fromEntries(VOICES.filter((v) => v.ssr).map((v) => [v.ssr, v]));
   const fmtWords = (n) => (n >= 1000 ? (n / 1000).toFixed(1).replace(/\.0$/, "") + "k" : n) + " 字";
   const PLAY_ICON = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>';
   const PAUSE_ICON = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>';
@@ -231,7 +226,7 @@
   function initComics() {
     $("#comicRail").innerHTML = COMICS.map(([f, t, s]) => `
       <div class="comic">
-        <video src="assets/comic/${f}.mp4" poster="assets/comic/${f}.webp" muted loop playsinline preload="none" data-autoplay></video>
+        <video src="assets/comic/${f}.mp4" poster="assets/comic/${f}.webp" muted loop playsinline preload="none" controlsList="nodownload" disablePictureInPicture data-autoplay></video>
         <b>${t}</b><span>${s || "&nbsp;"}</span>
       </div>`).join("");
   }
@@ -373,6 +368,7 @@
       const p = await loadDoc(d.id);
       if (rList[rIdx] !== it) return;
       rBody.innerHTML = `${head}${meta}${visualsHTML}<article class="prose">${p.html}</article>`;
+      $$("video", rBody).forEach((v) => { v.setAttribute("controlsList", "nodownload"); v.disablePictureInPicture = true; });
     } catch {
       $(".loading", rBody).textContent = "文档加载失败。";
     }
@@ -438,16 +434,128 @@
     $$("video[data-autoplay]").forEach((v) => vid.observe(v));
   }
 
+  /* ======================================================================
+     WATERMARK, ANTI-SAVE GUARDS & GATED BOOT
+     ====================================================================== */
+  function makeWatermarkUrl() {
+    const c = document.createElement("canvas");
+    c.width = 340; c.height = 220;
+    const ctx = c.getContext("2d");
+    if (!ctx) return "";
+    ctx.translate(170, 110);
+    ctx.rotate(-24 * Math.PI / 180);
+    ctx.font = '500 13px "PingFang SC","Microsoft YaHei",system-ui,sans-serif';
+    ctx.textAlign = "center";
+    ctx.fillStyle = "rgba(128,128,128,0.085)";
+    ctx.fillText("陈岳钧作品集 · 仅限面试阅览", 0, -6);
+    ctx.font = '400 11px "SF Mono",Consolas,monospace';
+    ctx.fillStyle = "rgba(128,128,128,0.065)";
+    ctx.fillText("CONFIDENTIAL · DO NOT REDISTRIBUTE", 0, 14);
+    return c.toDataURL("image/png");
+  }
+
+  function mountWatermark() {
+    const url = makeWatermarkUrl();
+    if (!url) return;
+    let attrObs = null;
+    const ensure = () => {
+      let el = document.getElementById("wmLayer");
+      if (!el) {
+        el = document.createElement("div");
+        el.id = "wmLayer";
+        el.className = "wm-layer";
+        el.setAttribute("aria-hidden", "true");
+        document.body.appendChild(el);
+        if (attrObs) attrObs.disconnect();
+        attrObs = new MutationObserver(() => {
+          if (el.hidden || el.style.display === "none" || el.style.visibility === "hidden" || el.style.opacity === "0" || !el.style.backgroundImage) ensure();
+        });
+        attrObs.observe(el, { attributes: true, attributeFilter: ["style", "class", "hidden"] });
+      }
+      el.hidden = false;
+      el.style.backgroundImage = `url("${url}")`;
+      el.style.display = "block";
+      el.style.visibility = "visible";
+      el.style.opacity = "1";
+    };
+    ensure();
+    new MutationObserver(() => { if (!document.getElementById("wmLayer")) ensure(); })
+      .observe(document.body, { childList: true });
+  }
+
+  function installGuards() {
+    document.addEventListener("contextmenu", (e) => {
+      if (e.target.closest("#gate input")) return;
+      e.preventDefault();
+    });
+    document.addEventListener("dragstart", (e) => e.preventDefault());
+    document.addEventListener("keydown", (e) => {
+      const mod = e.ctrlKey || e.metaKey;
+      if (mod && ["s", "p", "u"].includes(e.key.toLowerCase())) e.preventDefault();
+    });
+  }
+
+  function loadScript(src) {
+    return new Promise((res, rej) => {
+      const s = document.createElement("script");
+      s.src = src; s.onload = res; s.onerror = rej;
+      document.head.appendChild(s);
+    });
+  }
+
+  let booted = false;
+  async function bootPortfolio() {
+    if (booted) return;
+    booted = true;
+    $$("img[data-src]").forEach((img) => { img.src = img.dataset.src; img.removeAttribute("data-src"); });
+    mountWatermark();
+    installGuards();
+    await Promise.all([
+      loadScript("data/ssr-docs.js"),
+      loadScript("data/docs-index.js"),
+      loadScript("data/voice-data.js"),
+    ]);
+    SSR = window.SSR_DOCS || [];
+    DOCS = window.DOC_INDEX || [];
+    VOICES = window.VOICE_SETS || [];
+    ssrById = Object.fromEntries(SSR.map((s) => [s.id, s]));
+    docById = Object.fromEntries(DOCS.map((d) => [d.id, d]));
+    voiceById = Object.fromEntries(VOICES.map((v) => [v.id, v]));
+    voiceBySsr = Object.fromEntries(VOICES.filter((v) => v.ssr).map((v) => [v.ssr, v]));
+
+    initHero();
+    initSSR();
+    initCast();
+    initComics();
+    mountStudio("studio-fz", "fz");
+    mountStudio("studio-xx", "xx");
+    mountDocGrid("fzDocs", "fzFilter", "fz", { role: "角色 · BOSS · 皮肤", ui: "UI · 称号 · 图标", tech: "程序需求 · 迁移", world: "世界观 · 故事线" });
+    mountDocGrid("xxDocs", "xxFilter", "xx", { boss: "角色 · BOSS 设定", beast: "异兽设定", art: "美术与动作需求" });
+    mountDocGrid("famDocs", null, "fam", null);
+    mountDocGrid("mcnDocs", null, "mcn", null);
+    initScroll();
+  }
+
+  function initGate() {
+    const form = $("#gateForm"), input = $("#gateInput"), err = $("#gateErr");
+    if (!form) return;
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const val = (input.value || "").trim().toLowerCase();
+      if (val && window.__PF_FNV && window.__PF_FNV("pf26:" + val) === window.__PF_HASH) {
+        try { sessionStorage.setItem("pf_ok", "1"); } catch {}
+        window.__PF_OK = true;
+        document.documentElement.classList.remove("locked");
+        err.textContent = "";
+        bootPortfolio();
+      } else {
+        err.textContent = "邀请码不正确，请检查简历中的专属访问链接。";
+        input.focus();
+      }
+    });
+  }
+
   /* ---------- boot ---------- */
-  initHero();
-  initSSR();
-  initCast();
-  initComics();
-  mountStudio("studio-fz", "fz");
-  mountStudio("studio-xx", "xx");
-  mountDocGrid("fzDocs", "fzFilter", "fz", { role: "角色 · BOSS · 皮肤", ui: "UI · 称号 · 图标", tech: "程序需求 · 迁移", world: "世界观 · 故事线" });
-  mountDocGrid("xxDocs", "xxFilter", "xx", { boss: "角色 · BOSS 设定", beast: "异兽设定", art: "美术与动作需求" });
-  mountDocGrid("famDocs", null, "fam", null);
-  mountDocGrid("mcnDocs", null, "mcn", null);
-  initScroll();
+  if (window.__PF_OK) bootPortfolio();
+  else initGate();
 })();

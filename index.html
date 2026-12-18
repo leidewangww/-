@@ -6,10 +6,53 @@
   <title>陈岳钧 · 游戏策划作品集</title>
   <meta name="description" content="陈岳钧 · 游戏剧情 / 文案策划作品集：按项目独立呈现角色人设、配音台本、需求文档与系统策划案。" />
   <meta name="robots" content="noindex, nofollow" />
+  <meta name="referrer" content="no-referrer" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111111'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23fafaf7' font-family='sans-serif' font-size='28' font-weight='600'%3E陈%3C/text%3E%3C/svg%3E" />
+  <style>
+    html.locked body { overflow: hidden; }
+    html.locked body > *:not(#gate) { display: none !important; }
+    html:not(.locked) #gate { display: none !important; }
+  </style>
+  <script>
+    (function () {
+      var fnv = function (s) {
+        var h = 2166136261;
+        for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; }
+        return h.toString(16).padStart(8, "0");
+      };
+      var q = new URLSearchParams(location.search);
+      var k = (q.get("k") || q.get("key") || "").trim().toLowerCase();
+      var testGate = q.get("testgate") === "1";
+      var local = (location.protocol === "file:" || location.hostname === "127.0.0.1" || location.hostname === "localhost") && !testGate;
+      var saved = false;
+      try { saved = !testGate && sessionStorage.getItem("pf_ok") === "1"; } catch (e) {}
+      var ok = local || saved || (k && fnv("pf26:" + k) === "64830de9");
+      window.__PF_HASH = "64830de9";
+      window.__PF_FNV = fnv;
+      window.__PF_OK = !!ok;
+      if (ok) {
+        if (!local && !testGate) { try { sessionStorage.setItem("pf_ok", "1"); } catch (e) {} }
+      } else {
+        document.documentElement.classList.add("locked");
+      }
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+
+  <div id="gate" class="gate" role="region" aria-label="专属访问验证">
+    <div class="gate-card">
+      <div class="eyebrow">PRIVATE PORTFOLIO</div>
+      <h1>陈岳钧 · 作品集</h1>
+      <p>本作品集仅面向受邀面试官开放，请通过简历中的专属链接直接打开。</p>
+      <form class="gate-form" id="gateForm" autocomplete="off">
+        <input type="password" id="gateInput" placeholder="若链接参数丢失，可输入邀请码" aria-label="邀请码" />
+        <button type="submit">进入</button>
+      </form>
+      <div class="gate-err" id="gateErr"></div>
+    </div>
+  </div>
 
   <header class="nav" id="nav">
     <div class="wrap">
@@ -130,14 +173,14 @@
           <div><h3>活动海报与 UI 视觉</h3><div class="sub-note">点击大图预览</div></div>
         </div>
         <div class="p-gallery cols-4">
-          <figure class="wide" data-zoom="assets/fz_anniversary_wheel_4screens.webp"><div class="g-ph"><img src="assets/fz_anniversary_wheel_4screens.webp" alt="" loading="lazy"></div><figcaption>周年庆转盘 UI 包装（4 联屏）</figcaption></figure>
-          <figure data-zoom="assets/landed/fz-ui-summer-wheel.webp"><div class="g-ph"><img src="assets/landed/fz-ui-summer-wheel.webp" alt="" loading="lazy"></div><figcaption>夏日转盘 UI 包装</figcaption></figure>
-          <figure data-zoom="assets/landed/fz-ui-halfanniv-wheel.webp"><div class="g-ph"><img src="assets/landed/fz-ui-halfanniv-wheel.webp" alt="" loading="lazy"></div><figcaption>半周年转盘 UI 包装</figcaption></figure>
-          <figure data-zoom="assets/landed/fz-poster-duanwu.webp"><div class="g-ph"><img src="assets/landed/fz-poster-duanwu.webp" alt="" loading="lazy"></div><figcaption>端午活动海报视觉</figcaption></figure>
-          <figure data-zoom="assets/landed/fz-poster-orpheus.webp"><div class="g-ph"><img src="assets/landed/fz-poster-orpheus.webp" alt="" loading="lazy"></div><figcaption>无终冥土 · 俄耳浦斯海报</figcaption></figure>
-          <figure data-zoom="assets/landed/fz-pantafika-poster.webp"><div class="g-ph"><img src="assets/landed/fz-pantafika-poster.webp" alt="" loading="lazy"></div><figcaption>永劫魇主 · 潘塔菲卡海报</figcaption></figure>
-          <figure data-zoom="assets/landed/fz-milaoluo-poster.webp"><div class="g-ph"><img src="assets/landed/fz-milaoluo-poster.webp" alt="" loading="lazy"></div><figcaption>晨昏逆种 · 米劳罗海报</figcaption></figure>
-          <figure class="wide" data-zoom="assets/fz_world_map.webp"><div class="g-ph"><img src="assets/fz_world_map.webp" alt="" loading="lazy"></div><figcaption>大世界区域地图</figcaption></figure>
+          <figure class="wide" data-zoom="assets/fz_anniversary_wheel_4screens.webp"><div class="g-ph"><img data-src="assets/fz_anniversary_wheel_4screens.webp" alt="" loading="lazy"></div><figcaption>周年庆转盘 UI 包装（4 联屏）</figcaption></figure>
+          <figure data-zoom="assets/landed/fz-ui-summer-wheel.webp"><div class="g-ph"><img data-src="assets/landed/fz-ui-summer-wheel.webp" alt="" loading="lazy"></div><figcaption>夏日转盘 UI 包装</figcaption></figure>
+          <figure data-zoom="assets/landed/fz-ui-halfanniv-wheel.webp"><div class="g-ph"><img data-src="assets/landed/fz-ui-halfanniv-wheel.webp" alt="" loading="lazy"></div><figcaption>半周年转盘 UI 包装</figcaption></figure>
+          <figure data-zoom="assets/landed/fz-poster-duanwu.webp"><div class="g-ph"><img data-src="assets/landed/fz-poster-duanwu.webp" alt="" loading="lazy"></div><figcaption>端午活动海报视觉</figcaption></figure>
+          <figure data-zoom="assets/landed/fz-poster-orpheus.webp"><div class="g-ph"><img data-src="assets/landed/fz-poster-orpheus.webp" alt="" loading="lazy"></div><figcaption>无终冥土 · 俄耳浦斯海报</figcaption></figure>
+          <figure data-zoom="assets/landed/fz-pantafika-poster.webp"><div class="g-ph"><img data-src="assets/landed/fz-pantafika-poster.webp" alt="" loading="lazy"></div><figcaption>永劫魇主 · 潘塔菲卡海报</figcaption></figure>
+          <figure data-zoom="assets/landed/fz-milaoluo-poster.webp"><div class="g-ph"><img data-src="assets/landed/fz-milaoluo-poster.webp" alt="" loading="lazy"></div><figcaption>晨昏逆种 · 米劳罗海报</figcaption></figure>
+          <figure class="wide" data-zoom="assets/fz_world_map.webp"><div class="g-ph"><img data-src="assets/fz_world_map.webp" alt="" loading="lazy"></div><figcaption>大世界区域地图</figcaption></figure>
         </div>
       </div>
     </div>
@@ -193,8 +236,8 @@
           <div><h3>演出与概念画面</h3><div class="sub-note">点击大图预览</div></div>
         </div>
         <div class="p-gallery cols-2">
-          <figure data-zoom="assets/landed/xx-suanni.webp"><div class="g-ph"><img src="assets/landed/xx-suanni.webp" alt="" loading="lazy"></div><figcaption>业火狻猊 · 水墨风概念定调</figcaption></figure>
-          <figure data-zoom="assets/xx_battle_zhoushiyao.webp"><div class="g-ph"><img src="assets/xx_battle_zhoushiyao.webp" alt="" loading="lazy"></div><figcaption>战斗技能演出预览</figcaption></figure>
+          <figure data-zoom="assets/landed/xx-suanni.webp"><div class="g-ph"><img data-src="assets/landed/xx-suanni.webp" alt="" loading="lazy"></div><figcaption>业火狻猊 · 水墨风概念定调</figcaption></figure>
+          <figure data-zoom="assets/xx_battle_zhoushiyao.webp"><div class="g-ph"><img data-src="assets/xx_battle_zhoushiyao.webp" alt="" loading="lazy"></div><figcaption>战斗技能演出预览</figcaption></figure>
         </div>
       </div>
     </div>
@@ -221,13 +264,13 @@
           <div><h3>舆图与水墨事件原画</h3><div class="sub-note">外疆地块沙盒与关键人生节点水墨事件（点击放大）</div></div>
         </div>
         <div class="p-gallery">
-          <figure class="wide" data-zoom="assets/fam_terrain_realm.webp"><div class="g-ph"><img src="assets/fam_terrain_realm.webp" alt="" loading="lazy"></div><figcaption>外疆大舆图</figcaption></figure>
-          <figure data-zoom="assets/fam_terrain_taohua.webp"><div class="g-ph"><img src="assets/fam_terrain_taohua.webp" alt="" loading="lazy"></div><figcaption>桃花地块</figcaption></figure>
-          <figure data-zoom="assets/fam_ev_ascension.webp"><div class="g-ph"><img src="assets/fam_ev_ascension.webp" alt="" loading="lazy"></div><figcaption>事件原画 · 举族飞升</figcaption></figure>
-          <figure data-zoom="assets/fam_ev_imperial.webp"><div class="g-ph"><img src="assets/fam_ev_imperial.webp" alt="" loading="lazy"></div><figcaption>事件原画 · 金榜殿试</figcaption></figure>
-          <figure data-zoom="assets/fam_ev_physique.webp"><div class="g-ph"><img src="assets/fam_ev_physique.webp" alt="" loading="lazy"></div><figcaption>事件原画 · 先天体质觉醒</figcaption></figure>
-          <figure class="wide" data-zoom="assets/fam_ev_vial.webp"><div class="g-ph"><img src="assets/fam_ev_vial.webp" alt="" loading="lazy"></div><figcaption>事件原画 · 机缘秘宝</figcaption></figure>
-          <figure data-zoom="assets/fam_ev_sword.webp"><div class="g-ph"><img src="assets/fam_ev_sword.webp" alt="" loading="lazy"></div><figcaption>事件原画 · 剑道奇遇</figcaption></figure>
+          <figure class="wide" data-zoom="assets/fam_terrain_realm.webp"><div class="g-ph"><img data-src="assets/fam_terrain_realm.webp" alt="" loading="lazy"></div><figcaption>外疆大舆图</figcaption></figure>
+          <figure data-zoom="assets/fam_terrain_taohua.webp"><div class="g-ph"><img data-src="assets/fam_terrain_taohua.webp" alt="" loading="lazy"></div><figcaption>桃花地块</figcaption></figure>
+          <figure data-zoom="assets/fam_ev_ascension.webp"><div class="g-ph"><img data-src="assets/fam_ev_ascension.webp" alt="" loading="lazy"></div><figcaption>事件原画 · 举族飞升</figcaption></figure>
+          <figure data-zoom="assets/fam_ev_imperial.webp"><div class="g-ph"><img data-src="assets/fam_ev_imperial.webp" alt="" loading="lazy"></div><figcaption>事件原画 · 金榜殿试</figcaption></figure>
+          <figure data-zoom="assets/fam_ev_physique.webp"><div class="g-ph"><img data-src="assets/fam_ev_physique.webp" alt="" loading="lazy"></div><figcaption>事件原画 · 先天体质觉醒</figcaption></figure>
+          <figure class="wide" data-zoom="assets/fam_ev_vial.webp"><div class="g-ph"><img data-src="assets/fam_ev_vial.webp" alt="" loading="lazy"></div><figcaption>事件原画 · 机缘秘宝</figcaption></figure>
+          <figure data-zoom="assets/fam_ev_sword.webp"><div class="g-ph"><img data-src="assets/fam_ev_sword.webp" alt="" loading="lazy"></div><figcaption>事件原画 · 剑道奇遇</figcaption></figure>
         </div>
       </div>
 
@@ -261,13 +304,13 @@
           <div><h3>实机画面与 2.5D 像素管线</h3><div class="sub-note">老板桌面 OS、办公室基建与角色/设备像素规格（点击放大）</div></div>
         </div>
         <div class="p-gallery">
-          <figure class="wide" data-zoom="assets/mcn_desktop_live.webp"><div class="g-ph"><img src="assets/mcn_desktop_live.webp" alt="" loading="lazy"></div><figcaption>复古老板桌面 OS 实机（微聊 × 直聘通 × 直播间）</figcaption></figure>
-          <figure data-zoom="assets/mcn_office_25d.webp"><div class="g-ph"><img src="assets/mcn_office_25d.webp" alt="" loading="lazy"></div><figcaption>2.5D 像素办公室与温控 / 电力基建</figcaption></figure>
-          <figure data-zoom="assets/mcn_pixel_live_states.webp"><div class="g-ph"><img src="assets/mcn_pixel_live_states.webp" alt="" loading="lazy"></div><figcaption>直播 10 态纯像素序列帧</figcaption></figure>
-          <figure data-zoom="assets/mcn_browser_sites.webp"><div class="g-ph"><img src="assets/mcn_browser_sites.webp" alt="" loading="lazy"></div><figcaption>仿真浏览器（11 行业站点）</figcaption></figure>
-          <figure data-zoom="assets/mcn_sprite_qc_lineup.webp"><div class="g-ph"><img src="assets/mcn_sprite_qc_lineup.webp" alt="" loading="lazy"></div><figcaption>30 角色像素体量自动化质检</figcaption></figure>
-          <figure class="wide" data-zoom="assets/mcn_equipment_lv1_7.webp"><div class="g-ph"><img src="assets/mcn_equipment_lv1_7.webp" alt="" loading="lazy"></div><figcaption>7 阶剪辑设备 1:1 像素体量</figcaption></figure>
-          <figure data-zoom="assets/mcn_anim_preview.webp"><div class="g-ph"><img src="assets/mcn_anim_preview.webp" alt="" loading="lazy"></div><figcaption>44 帧动作与四向工位预览器</figcaption></figure>
+          <figure class="wide" data-zoom="assets/mcn_desktop_live.webp"><div class="g-ph"><img data-src="assets/mcn_desktop_live.webp" alt="" loading="lazy"></div><figcaption>复古老板桌面 OS 实机（微聊 × 直聘通 × 直播间）</figcaption></figure>
+          <figure data-zoom="assets/mcn_office_25d.webp"><div class="g-ph"><img data-src="assets/mcn_office_25d.webp" alt="" loading="lazy"></div><figcaption>2.5D 像素办公室与温控 / 电力基建</figcaption></figure>
+          <figure data-zoom="assets/mcn_pixel_live_states.webp"><div class="g-ph"><img data-src="assets/mcn_pixel_live_states.webp" alt="" loading="lazy"></div><figcaption>直播 10 态纯像素序列帧</figcaption></figure>
+          <figure data-zoom="assets/mcn_browser_sites.webp"><div class="g-ph"><img data-src="assets/mcn_browser_sites.webp" alt="" loading="lazy"></div><figcaption>仿真浏览器（11 行业站点）</figcaption></figure>
+          <figure data-zoom="assets/mcn_sprite_qc_lineup.webp"><div class="g-ph"><img data-src="assets/mcn_sprite_qc_lineup.webp" alt="" loading="lazy"></div><figcaption>30 角色像素体量自动化质检</figcaption></figure>
+          <figure class="wide" data-zoom="assets/mcn_equipment_lv1_7.webp"><div class="g-ph"><img data-src="assets/mcn_equipment_lv1_7.webp" alt="" loading="lazy"></div><figcaption>7 阶剪辑设备 1:1 像素体量</figcaption></figure>
+          <figure data-zoom="assets/mcn_anim_preview.webp"><div class="g-ph"><img data-src="assets/mcn_anim_preview.webp" alt="" loading="lazy"></div><figcaption>44 帧动作与四向工位预览器</figcaption></figure>
         </div>
       </div>
 
@@ -305,11 +348,8 @@
   </div>
 
   <div class="lightbox" id="lightbox"><img alt="" /></div>
-  <audio id="player" preload="none"></audio>
+  <audio id="player" preload="none" controlsList="nodownload"></audio>
 
-  <script src="data/ssr-docs.js"></script>
-  <script src="data/docs-index.js"></script>
-  <script src="data/voice-data.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

@@ -423,9 +423,9 @@
     addEventListener("scroll", () => nav.classList.toggle("scrolled", scrollY > 8), { passive: true });
 
     const links = $$(".nav-links a");
-    const ids = ["p-fz", "p-xx", "p-fam", "p-mcn", "about"];
+    const ids = ["about", "p-fz", "p-xx", "p-fam", "p-mcn"];
     const spyFn = () => {
-      let cur = "";
+      let cur = "about";
       ids.forEach((id) => { const el = document.getElementById(id); if (el && el.getBoundingClientRect().top < innerHeight * 0.35) cur = id; });
       links.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + cur));
     };

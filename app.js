@@ -10,7 +10,7 @@
   const DOCS = window.DOC_INDEX || [];
   const VOICES = window.VOICE_SETS || [];
 
-  const PROJ = { fz: "风之痕迹", xx: "在研国风 MMO", fam: "万世仙谱", mcn: "星海 MCN" };
+  const PROJ = { fz: "风之痕迹", xx: "在研国风 MMO", fam: "万世仙谱", mcn: "我推的主播·像素工坊" };
   const EL = {
     火: ["fire", "var(--el-fire)"], 风: ["wind", "var(--el-wind)"], 水: ["water", "var(--el-water)"],
     土: ["earth", "var(--el-earth)"], 光: ["light", "var(--el-light)"], 暗: ["dark", "var(--el-dark)"],

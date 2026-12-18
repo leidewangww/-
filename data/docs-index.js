@@ -981,7 +981,7 @@ window.DOC_INDEX = [
   "proj": "mcn",
   "sub": "design",
   "kind": "立项策划案",
-  "title": "星海 MCN · 立项策划案",
+  "title": "我推的主播·像素工坊 · 立项策划案",
   "cover": "",
   "imgs": 0,
   "words": 3600,
